@@ -1,0 +1,112 @@
+# ==========================================================================
+# TerraMind AI - version control exclusions
+# Rule of thumb: anything secret, downloadable, or regenerable stays out.
+# ==========================================================================
+
+# --------------------------- Python / tooling ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+.installed.cfg
+
+# --------------------------- Virtual environments ------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# --------------------------- Secrets (NEVER COMMIT) ----------------------
+# Local environment file holding NASA Earthdata credentials.
+.env
+.env.*
+!.env.example
+
+# Netrc files created by 'earthaccess.login(persistent=True)'.
+# These contain your Earthdata password / bearer token in plain text.
+.netrc
+_netrc
+.netrc.*
+*.netrc
+
+# Earthdata / EDL token caches and cookie jars
+.earthdata/
+.dodsrc
+.pgpass
+
+# Any stray key material
+*.pem
+*.key
+
+# --------------------------- Downloaded NASA data ------------------------
+# Raw granules are large, are governed by NASA redistribution terms,
+# and must never be committed to git. Directory structure is preserved
+# with .gitkeep placeholders.
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+# Manifest outputs live under data/interim, but the directory itself must
+# survive a clone. Re-include the directory first, ignore its contents, then
+# re-include the placeholder - git cannot re-include a file inside an
+# excluded parent, so the order of these rules matters.
+!data/interim/manifests/
+data/interim/manifests/*
+!data/interim/manifests/.gitkeep
+
+# Common Earth-observation file formats, as a safety net in case a file
+# is ever written outside the data/ tree.
+*.nc
+*.nc4
+*.hdf
+*.hdf5
+*.h5
+*.tif
+*.tiff
+*.zarr/
+*.grib
+*.grib2
+*.parquet
+*.feather
+
+# --------------------------- Logs ----------------------------------------
+logs/*
+!logs/.gitkeep
+*.log
+
+# --------------------------- Caches --------------------------------------
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# --------------------------- Editor / OS --------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------------- Temporary --------------------------------
+*.tmp
+*.temp
+*.bak

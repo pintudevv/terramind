@@ -1,0 +1,122 @@
+# ==========================================================================
+# TerraMind AI - data source catalogue (Milestone 01)
+#
+# Every identifier below was verified against NASA's Common Metadata
+# Repository (CMR) on 2026-11-16. Nothing here is guessed. Verification
+# command:
+#   https://cmr.earthdata.nasa.gov/search/collections.json?short_name=<SHORT_NAME>
+# ==========================================================================
+
+region:
+  name: gujarat
+  country: India
+  # APPROXIMATE bounding box (WGS84, lon_min, lat_min, lon_max, lat_max).
+  # Used only as a *search envelope* when querying catalogues, because
+  # NASA APIs require rectangular queries. It is NOT the state boundary
+  # and MUST NOT be used for final clipping - see `boundary` below.
+  search_bbox: [68.1, 20.1, 74.5, 24.7]
+  crs: EPSG:4326            # WGS84 geographic, longitude/latitude in degrees
+
+boundary:
+  # Final clipping is done with a real administrative polygon, not a box.
+  # Source and licence must be verified before this file is committed to
+  # the processed pipeline (Phase 7). Left unset deliberately.
+  source: datameet-india-admin-boundaries
+  level: state
+  licence_verified: false
+  path: data/external/india_states.geojson
+
+temporal:
+  # Milestone 01 feasibility window.
+  start: "2023-06-01"
+  end: "2023-08-31"
+  # Monsoon (southwest) season in Gujarat - maximum vegetation stress signal
+  # contrast and the period where cloud contamination matters most.
+
+datasets:
+
+  imerg:
+    name: "GPM IMERG Final Precipitation L3"
+    short_name: GPM_3IMERGDF
+    concept_id: C2723754864-GES_DISC
+    version: "07"
+    provider: GES_DISC
+    processing_level: L3
+    temporal_resolution: daily
+    spatial_resolution_deg: 0.1
+    native_grid: WGS84 geographic (lat/lon)
+    units: mm/day
+    requires_auth: true
+    access: earthaccess
+    notes: >
+      'Final' run is the research-grade product, with roughly 3.5 months
+      latency. The 2023 window is therefore fully available as Final.
+      Half-hourly sibling collection is GPM_3IMERGHH (C2723754847-GES_DISC),
+      not used in Milestone 01.
+
+  smap_l4:
+    name: "SMAP L4 Global 3-hourly 9 km EASE-Grid Soil Moisture"
+    short_name: SPL4SMGP
+    concept_id: C3480440870-NSIDC_CPRD
+    version: "008"
+    provider: NSIDC_CPRD
+    processing_level: L4
+    temporal_resolution: 3-hourly
+    spatial_resolution_km: 9
+    native_grid: EASE-Grid 2.0, global cylindrical equal-area
+    units: m3/m3
+    requires_auth: true
+    access: earthaccess
+    notes: >
+      Version 008 is current; older documentation often cites 007.
+      L4 is a model-assimilation product, not a direct retrieval, and every
+      granule spans the whole globe - so it cannot be downloaded
+      "for Gujarat only". Milestone 01 acquires a small, hand-picked set of
+      dates rather than the full 92-day window (~15-22 GB).
+
+  modis_mod13q1:
+    name: "MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid"
+    short_name: MOD13Q1
+    concept_id: C1748066515-LPCLOUD
+    version: "061"
+    provider: LPCLOUD
+    processing_level: L3
+    temporal_resolution: 16-day composite
+    spatial_resolution_m: 250
+    native_grid: MODIS sinusoidal (MODLAND)
+    variables: [NDVI, EVI]
+    scale_factor: 0.0001
+    fill_value: -3000
+    requires_auth: true
+    access: appeears
+    notes: >
+      Native granules are HDF4, which the pip rasterio/GDAL wheels cannot
+      read. Milestone 01 therefore acquires MOD13Q1 through NASA AppEEARS
+      area samples (GeoTIFF + QA), which also removes the need for
+      hand-rolled HDF4 parsing and sinusoidal reprojection.
+
+  power:
+    name: "NASA POWER - Prediction Of Worldwide Energy Resources"
+    provider: NASA LaRC
+    access: rest-api
+    endpoint: https://power.larc.nasa.gov/api/temporal/daily/point
+    requires_auth: false
+    temporal_resolution: daily
+    community: AG
+    parameters:
+      T2M: mean 2 m air temperature (degC)
+      PRECTOTCORR: precipitation, bias-corrected (mm/day)
+      ALLSKY_SFC_SW_DWN: all-sky surface shortwave downward irradiance (kWh/m2/day)
+    notes: >
+      POWER is NOT a raw satellite product. Values are primarily
+      reanalysis/model-derived (MERRA-2 lineage) with satellite-informed
+      corrections depending on parameter. It must be documented and treated
+      as model context, not as an independent observation. The API rejects
+      HTTP HEAD requests (returns 404) - use GET only.
+
+storage:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  external: data/external
+  manifests: data/interim/manifests

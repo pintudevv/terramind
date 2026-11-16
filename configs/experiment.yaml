@@ -1,0 +1,41 @@
+# ==========================================================================
+# TerraMind AI - experiment configuration
+#
+# Phase 0 declares only what is already decided. Modelling, feature and
+# evaluation settings are intentionally absent: they are added in the phase
+# that defines them, once the data feasibility questions are answered.
+# ==========================================================================
+
+experiment:
+  name: milestone-01-feasibility
+  description: >
+    Establish whether GPM IMERG, SMAP L4, MODIS MOD13Q1 and NASA POWER can be
+    acquired, inspected and aligned over Gujarat for June-August 2023, and
+    document the limits of that combination before any modelling begins.
+  random_seed: 42
+  status: data-acquisition
+
+scope:
+  region: gujarat
+  period_start: "2023-06-01"
+  period_end: "2023-08-31"
+
+# Hard safety limits. Acquisition must refuse to exceed these without an
+# explicit override, so a typo cannot trigger a multi-gigabyte download.
+acquisition:
+  max_granules_per_dataset: 12
+  max_total_download_gb: 3
+  request_timeout_seconds: 60
+  max_retries: 3
+  backoff_factor: 2.0
+
+logging:
+  level: INFO
+  directory: logs
+  format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
+
+paths:
+  configs: configs
+  data_config: configs/data.yaml
+  notebooks: notebooks
+  docs: docs
