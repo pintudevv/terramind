@@ -1,0 +1,76 @@
+# ===========================================================================
+# TerraMind AI - line-ending and binary-file policy
+#
+# Why this file exists
+# --------------------
+# This project is developed on Windows but the code is science code that is
+# reviewed and run on Linux (CI, HPC, cloud). The developer machine has
+# `core.autocrlf=true`, which silently rewrites line endings to CRLF on
+# checkout. That makes the SAME file produce different bytes on Windows and
+# Linux, which shows up as "whole file changed" diffs and, worse, can make a
+# YAML/TOML/script produce different content than what was reviewed.
+#
+# The rules below force one canonical representation in the repository:
+#   text   -> LF ("\n") in git, on every operating system
+#   binary -> stored verbatim, never converted, never diffed as text
+# ===========================================================================
+
+# Default: let git detect text files, normalise to LF inside the repository,
+# and check them out with LF on every platform (including Windows).
+* text=auto eol=lf
+
+# --- Explicit text types -------------------------------------------------
+# These are declared even though `text=auto` would usually get them right:
+# being explicit removes any dependence on git's content sniffing, and it is
+# what makes the policy reviewable by a human.
+*.py        text eol=lf
+*.pyi       text eol=lf
+*.md        text eol=lf
+*.rst       text eol=lf
+*.toml      text eol=lf
+*.yaml      text eol=lf
+*.yml       text eol=lf
+*.json      text eol=lf
+*.geojson   text eol=lf
+*.txt       text eol=lf
+*.cfg       text eol=lf
+*.ini       text eol=lf
+*.sh        text eol=lf
+*.example   text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+.env.example   text eol=lf
+requirements*.txt text eol=lf
+
+# --- Binary / data formats -----------------------------------------------
+# Earth-observation data and arrays. Declared binary for two reasons:
+#   1. git must never apply CRLF conversion to a scientific data file --
+#      that would corrupt it in a way that only shows up at read time.
+#   2. git should not attempt text diffs or merge on them.
+# `binary` is shorthand for `-text -diff -merge`.
+*.nc        binary
+*.nc4       binary
+*.hdf       binary
+*.h4        binary
+*.hdf4      binary
+*.h5        binary
+*.hdf5      binary
+*.tif       binary
+*.tiff      binary
+*.zip       binary
+*.gz        binary
+*.tar       binary
+*.parquet   binary
+*.npy       binary
+*.npz       binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.pdf       binary
+*.gpkg      binary
+
+# --- Lockfiles -----------------------------------------------------------
+# uv.lock is machine-generated but is plain text and IS meant to be reviewed
+# and diffed, so it stays a normal LF text file.
+uv.lock     text eol=lf

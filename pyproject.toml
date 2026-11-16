@@ -19,12 +19,16 @@ classifiers = [
 ]
 
 # --------------------------------------------------------------------------
-# Stage 1 (Phase 0) dependencies only.
+# Dependencies, added in the phase that first needs them.
+#
+# Installed so far:
+#   numpy/pandas/xarray/PyYAML/requests/python-dotenv -> Phase 0 foundation
+#   earthaccess   -> Phase 1  (NASA Earthdata authentication; also used for
+#                                discovery in Phase 3)
 #
 # Deliberately NOT installed yet, because they are only needed by later
 # milestones and several of them have Windows binary-wheel constraints:
 #
-#   earthaccess   -> Phase 1/3  (NASA Earthdata authentication + discovery)
 #   netCDF4       -> Phase 5    (reading IMERG / SMAP NetCDF-4 files)
 #   h5py          -> Phase 5    (SMAP L4 HDF5 granule introspection)
 #   rasterio      -> Phase 5/7  (raster I/O, reprojection)
@@ -45,6 +49,7 @@ dependencies = [
     "PyYAML>=6.0,<7",
     "requests>=2.32,<3",
     "python-dotenv>=1.0,<2",
+    "earthaccess>=0.19.0",
 ]
 
 [dependency-groups]
