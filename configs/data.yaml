@@ -71,8 +71,10 @@ datasets:
       Version 008 is current; older documentation often cites 007.
       L4 is a model-assimilation product, not a direct retrieval, and every
       granule spans the whole globe - so it cannot be downloaded
-      "for Gujarat only". Milestone 01 acquires a small, hand-picked set of
-      dates rather than the full 92-day window (~15-22 GB).
+      "for Gujarat only". A measured 3-hourly granule is 143.6 MB, and CMR
+      matches 741 of them over 2023-06-01..2023-08-31, so the full window is
+      roughly 106 GB. Milestone 01 therefore acquires a small, hand-picked
+      set of representative dates instead.
 
   modis_mod13q1:
     name: "MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid"
@@ -106,7 +108,9 @@ datasets:
     parameters:
       T2M: mean 2 m air temperature (degC)
       PRECTOTCORR: precipitation, bias-corrected (mm/day)
-      ALLSKY_SFC_SW_DWN: all-sky surface shortwave downward irradiance (kWh/m2/day)
+      # Unit verified from a live API response: POWER reports MJ/m^2/day for
+      # ALLSKY_SFC_SW_DWN under community=AG, not kWh/m2/day.
+      ALLSKY_SFC_SW_DWN: all-sky surface shortwave downward irradiance (MJ/m^2/day)
     notes: >
       POWER is NOT a raw satellite product. Values are primarily
       reanalysis/model-derived (MERRA-2 lineage) with satellite-informed
