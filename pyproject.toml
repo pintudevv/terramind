@@ -25,16 +25,18 @@ classifiers = [
 #   numpy/pandas/xarray/PyYAML/requests/python-dotenv -> Phase 0 foundation
 #   earthaccess   -> Phase 1  (NASA Earthdata authentication; also used for
 #                                discovery in Phase 3)
+#   rasterio      -> Phase 3  (read GeoTIFF metadata only: CRS, size, dtype,
+#                                nodata - no reprojection yet)
 #
 # Deliberately NOT installed yet, because they are only needed by later
 # milestones and several of them have Windows binary-wheel constraints:
 #
 #   netCDF4       -> Phase 5    (reading IMERG / SMAP NetCDF-4 files)
 #   h5py          -> Phase 5    (SMAP L4 HDF5 granule introspection)
-#   rasterio      -> Phase 5/7  (raster I/O, reprojection)
 #   rioxarray     -> Phase 5/7  (xarray <-> rasterio bridge)
 #   geopandas     -> Phase 7    (Gujarat polygon handling)
-#   pyproj        -> Phase 7    (coordinate reference system transforms)
+#   pyproj        -> Phase 7    (coordinate reference system transforms; also
+#                                needed for the first MODIS reprojection)
 #   shapely       -> Phase 7    (geometry operations)
 #   zarr          -> Phase 7    (chunked processed-store format)
 #   pyarrow       -> Phase 3    (Parquet manifests)
@@ -50,6 +52,7 @@ dependencies = [
     "requests>=2.32,<3",
     "python-dotenv>=1.0,<2",
     "earthaccess>=0.19.0",
+    "rasterio>=1.4,<2",
 ]
 
 [dependency-groups]
