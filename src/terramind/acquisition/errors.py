@@ -1,9 +1,12 @@
-"""Exceptions shared by the discovery sources.
+"""Exceptions shared by discovery and acquisition.
 
-Four small classes rather than one, because the discovery CLI reports each
-source separately: "AppEEARS was unreachable" and "CMR returned no hits" need
-different words in the report, and a caller may reasonably retry one and not
-the other.
+Separate small classes rather than one, because each CLI reports its failures
+separately: "AppEEARS was unreachable" and "CMR returned no hits" need different
+words in the report, and a caller may reasonably retry one and not the other.
+
+The download family is split on the same principle. A 403 is a credentials
+problem that retrying cannot fix; a dropped connection is worth another attempt
+because the transfer can resume from the bytes already on disk.
 """
 
 from __future__ import annotations
@@ -62,3 +65,40 @@ class AppEEARSTaskFailedError(AppEEARSTaskError):
 
 class AppEEARSDownloadError(AppEEARSTaskError):
     """A bundle file could not be transferred, or failed integrity checks."""
+
+
+class DownloadError(RuntimeError):
+    """A file could not be transferred, or failed a size/integrity check.
+
+    Covers the direct-download path (SMAP granules) rather than the AppEEARS
+    bundle path, which has its own subclass above. Subclasses ``RuntimeError``
+    because it is not a discovery failure: the catalogue answered correctly and
+    the bytes did not arrive.
+    """
+
+
+class DownloadTransientError(DownloadError):
+    """A retryable transport or server-side failure.
+
+    Dropped connections, timeouts and 5xx responses belong here. The partial
+    ``.part`` file is deliberately kept on disk so the next attempt can resume
+    with an HTTP Range request instead of starting from zero.
+    """
+
+
+class DownloadAuthError(DownloadError):
+    """The server refused the credentials (HTTP 401) or the grant (HTTP 403).
+
+    Retrying cannot fix this, so it is a distinct class: the download loop
+    stops immediately and the message never includes a token or a password.
+    """
+
+
+class SmapSelectionError(DiscoveryError):
+    """The discovered SMAP granules are not the approved daily sample.
+
+    Raised for a duplicate granule, two granules claiming the same calendar
+    day, a filename that does not parse, or a selection whose size is not the
+    one the plan approved. Stopping here is cheaper than downloading the wrong
+    13 GiB.
+    """

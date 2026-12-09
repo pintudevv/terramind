@@ -1,0 +1,617 @@
+{
+  "inspection_metadata": {
+    "inspection_date": "2026-12-09T23:42:00.563934",
+    "phase": "Phase 5",
+    "product": "MOD13Q1",
+    "version": "061",
+    "composites_inspected": 3
+  },
+  "summary": {
+    "composites_inspected": 3,
+    "composite_dates": [
+      "2023-05-25",
+      "2023-06-10",
+      "2023-06-26"
+    ],
+    "raster_consistency": {
+      "all_same_width": true,
+      "widths": [
+        3886
+      ],
+      "all_same_height": true,
+      "heights": [
+        2209
+      ],
+      "all_same_transform": true,
+      "all_same_crs": true
+    },
+    "ndvi_summary": {
+      "mean_of_scaled_means": 0.26307442784309387,
+      "fill_fraction_mean": 0.4821003938954018,
+      "valid_scaled_fraction_mean": 0.5178996061045983
+    },
+    "qa_summary": {
+      "total_pixels": 25752522,
+      "total_fill_pixels": 7770161,
+      "fill_fraction": 0.3017242738400534,
+      "bit_field_totals": {
+        "modland_qa": {
+          "produced_good_quality": 6408926,
+          "produced_other_quality": 2525823,
+          "not_produced_cloud": 4402408,
+          "not_produced_other": 4645204
+        },
+        "vi_usefulness": {
+          "best_quality": 0,
+          "good_quality": 5364492,
+          "ok_quality": 2261920,
+          "poor_quality": 2474264,
+          "marginal_quality": 927375,
+          "snow_ice": 559445,
+          "cloudy": 781613,
+          "not_useful_other": 384846
+        },
+        "aerosol_quantity": {
+          "low": 5504085,
+          "high": 12478276
+        },
+        "adjacent_cloud": {
+          "no": 9813764,
+          "yes": 8168597
+        },
+        "atmosphere_brdf": {
+          "no_correction": 11141426,
+          "correction_applied": 6840935
+        },
+        "mixed_clouds": {
+          "no": 13418085,
+          "yes": 4564276
+        },
+        "land_water_mask": {
+          "land_desert": 853660,
+          "land_no_desert": 4664186,
+          "inland_water": 11190563,
+          "sea_water": 1273952
+        },
+        "possible_snow_ice": {
+          "no": 16794439,
+          "yes": 1187922
+        },
+        "possible_shadow": {
+          "no": 17840658,
+          "yes": 141703
+        },
+        "cirrus_detected": {
+          "no": 13418085,
+          "yes": 4564276
+        },
+        "internal_cloud_algo": {
+          "no": 12639800,
+          "yes": 5342561
+        }
+      }
+    },
+    "common_issues": {}
+  },
+  "composites": [
+    {
+      "composite_date": "2023-05-25",
+      "ndvi_file": "data\\raw\\modis\\MOD13Q1\\2023\\06\\NDVI\\MOD13Q1.061__250m_16_days_NDVI_20230525T000000_aid0001.tif",
+      "qa_file": "data\\raw\\modis\\MOD13Q1\\2023\\06\\QA\\MOD13Q1.061__250m_16_days_VI_Quality_20230525T000000_aid0001.tif",
+      "ndvi_info": {
+        "file_path": "data\\raw\\modis\\MOD13Q1\\2023\\06\\NDVI\\MOD13Q1.061__250m_16_days_NDVI_20230525T000000_aid0001.tif",
+        "layer": "NDVI",
+        "composite_date": "2023-05-25",
+        "width": 3886,
+        "height": 2209,
+        "band_count": 1,
+        "dtype": "int16",
+        "crs_wkt": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"unknown\",SPHEROID[\"unknown\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "crs_proj4": "+proj=sinu +lon_0=0 +x_0=0 +y_0=0 +R=6371007.181 +units=m +no_defs=True",
+        "transform": [
+          231.6563582625,
+          0.0,
+          6879498.871321462,
+          0.0,
+          -231.6563582625,
+          2746749.439918462,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pixel_size_m": [
+          231.6563582625,
+          231.6563582625
+        ],
+        "bounds": {
+          "left": 6879498.871321462,
+          "bottom": 2235020.5445165997,
+          "right": 7779715.479529537,
+          "top": 2746749.439918462
+        },
+        "nodata": -3000.0,
+        "scale_factor": 0.0001,
+        "offset": 0.0,
+        "tags": {
+          "add_offset": "0.0",
+          "scale_factor": "0.0001",
+          "units": "NDVI",
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "qa_info": {
+        "file_path": "data\\raw\\modis\\MOD13Q1\\2023\\06\\QA\\MOD13Q1.061__250m_16_days_VI_Quality_20230525T000000_aid0001.tif",
+        "layer": "VI_Quality",
+        "composite_date": "2023-05-25",
+        "width": 3886,
+        "height": 2209,
+        "band_count": 1,
+        "dtype": "uint16",
+        "crs_wkt": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"unknown\",SPHEROID[\"unknown\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "crs_proj4": "+proj=sinu +lon_0=0 +x_0=0 +y_0=0 +R=6371007.181 +units=m +no_defs=True",
+        "transform": [
+          231.6563582625,
+          0.0,
+          6879498.871321462,
+          0.0,
+          -231.6563582625,
+          2746749.439918462,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pixel_size_m": [
+          231.6563582625,
+          231.6563582625
+        ],
+        "bounds": {
+          "left": 6879498.871321462,
+          "bottom": 2235020.5445165997,
+          "right": 7779715.479529537,
+          "top": 2746749.439918462
+        },
+        "nodata": 65535.0,
+        "scale_factor": 1.0,
+        "offset": 0.0,
+        "tags": {
+          "add_offset": "0",
+          "scale_factor": "1",
+          "units": "NA",
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "ndvi_stats": {
+        "composite_date": "2023-05-25",
+        "total_pixels": 8584174,
+        "fill_pixels": 4133977,
+        "fill_fraction": 0.4815812214430882,
+        "raw_min": -2000,
+        "raw_max": 9969,
+        "raw_mean": 2640.023116729439,
+        "raw_std": 1231.2462474881245,
+        "raw_p25": 1926.0,
+        "raw_p50": 2575.0,
+        "raw_p75": 3380.0,
+        "scaled_min": -0.19999998807907104,
+        "scaled_max": 0.9968999624252319,
+        "scaled_mean": 0.2640022933483124,
+        "scaled_std": 0.1231246218085289,
+        "scaled_p25": 0.19259999692440033,
+        "scaled_p50": 0.2574999928474426,
+        "scaled_p75": 0.33799999952316284,
+        "valid_scaled_pixels": 4450197,
+        "valid_scaled_fraction": 0.5184187785569119,
+        "below_valid_min": 0,
+        "above_valid_max": 0
+      },
+      "qa_stats": {
+        "composite_date": "2023-05-25",
+        "total_pixels": 8584174,
+        "fill_pixels": 2589653,
+        "fill_fraction": 0.3016775987998379,
+        "unique_values": 177,
+        "modland_qa": {
+          "produced_good_quality": 3512744,
+          "produced_other_quality": 720990,
+          "not_produced_cloud": 216433,
+          "not_produced_other": 1544354
+        },
+        "vi_usefulness": {
+          "best_quality": 0,
+          "good_quality": 3473294,
+          "ok_quality": 667275,
+          "poor_quality": 188439,
+          "marginal_quality": 69541,
+          "snow_ice": 37444,
+          "cloudy": 8373,
+          "not_useful_other": 5023
+        },
+        "aerosol_quantity": {
+          "low": 872987,
+          "high": 5121534
+        },
+        "adjacent_cloud": {
+          "no": 3739902,
+          "yes": 2254619
+        },
+        "atmosphere_brdf": {
+          "no_correction": 4364969,
+          "correction_applied": 1629552
+        },
+        "mixed_clouds": {
+          "no": 4472522,
+          "yes": 1521999
+        },
+        "land_water_mask": {
+          "land_desert": 308089,
+          "land_no_desert": 1523202,
+          "inland_water": 4159685,
+          "sea_water": 3545
+        },
+        "possible_snow_ice": {
+          "no": 5607483,
+          "yes": 387038
+        },
+        "possible_shadow": {
+          "no": 5947684,
+          "yes": 46837
+        },
+        "cirrus_detected": {
+          "no": 4472522,
+          "yes": 1521999
+        },
+        "internal_cloud_algo": {
+          "no": 4446597,
+          "yes": 1547924
+        }
+      },
+      "issues": []
+    },
+    {
+      "composite_date": "2023-06-10",
+      "ndvi_file": "data\\raw\\modis\\MOD13Q1\\2023\\06\\NDVI\\MOD13Q1.061__250m_16_days_NDVI_20230610T000000_aid0001.tif",
+      "qa_file": "data\\raw\\modis\\MOD13Q1\\2023\\06\\QA\\MOD13Q1.061__250m_16_days_VI_Quality_20230610T000000_aid0001.tif",
+      "ndvi_info": {
+        "file_path": "data\\raw\\modis\\MOD13Q1\\2023\\06\\NDVI\\MOD13Q1.061__250m_16_days_NDVI_20230610T000000_aid0001.tif",
+        "layer": "NDVI",
+        "composite_date": "2023-06-10",
+        "width": 3886,
+        "height": 2209,
+        "band_count": 1,
+        "dtype": "int16",
+        "crs_wkt": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"unknown\",SPHEROID[\"unknown\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "crs_proj4": "+proj=sinu +lon_0=0 +x_0=0 +y_0=0 +R=6371007.181 +units=m +no_defs=True",
+        "transform": [
+          231.6563582625,
+          0.0,
+          6879498.871321462,
+          0.0,
+          -231.6563582625,
+          2746749.439918462,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pixel_size_m": [
+          231.6563582625,
+          231.6563582625
+        ],
+        "bounds": {
+          "left": 6879498.871321462,
+          "bottom": 2235020.5445165997,
+          "right": 7779715.479529537,
+          "top": 2746749.439918462
+        },
+        "nodata": -3000.0,
+        "scale_factor": 0.0001,
+        "offset": 0.0,
+        "tags": {
+          "add_offset": "0.0",
+          "scale_factor": "0.0001",
+          "units": "NDVI",
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "qa_info": {
+        "file_path": "data\\raw\\modis\\MOD13Q1\\2023\\06\\QA\\MOD13Q1.061__250m_16_days_VI_Quality_20230610T000000_aid0001.tif",
+        "layer": "VI_Quality",
+        "composite_date": "2023-06-10",
+        "width": 3886,
+        "height": 2209,
+        "band_count": 1,
+        "dtype": "uint16",
+        "crs_wkt": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"unknown\",SPHEROID[\"unknown\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "crs_proj4": "+proj=sinu +lon_0=0 +x_0=0 +y_0=0 +R=6371007.181 +units=m +no_defs=True",
+        "transform": [
+          231.6563582625,
+          0.0,
+          6879498.871321462,
+          0.0,
+          -231.6563582625,
+          2746749.439918462,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pixel_size_m": [
+          231.6563582625,
+          231.6563582625
+        ],
+        "bounds": {
+          "left": 6879498.871321462,
+          "bottom": 2235020.5445165997,
+          "right": 7779715.479529537,
+          "top": 2746749.439918462
+        },
+        "nodata": 65535.0,
+        "scale_factor": 1.0,
+        "offset": 0.0,
+        "tags": {
+          "add_offset": "0",
+          "scale_factor": "1",
+          "units": "NA",
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "ndvi_stats": {
+        "composite_date": "2023-06-10",
+        "total_pixels": 8584174,
+        "fill_pixels": 4131528,
+        "fill_fraction": 0.4812959289967794,
+        "raw_min": -2000,
+        "raw_max": 9988,
+        "raw_mean": 2601.2264972333305,
+        "raw_std": 1306.1066631039741,
+        "raw_p25": 1869.0,
+        "raw_p50": 2544.0,
+        "raw_p75": 3385.0,
+        "scaled_min": -0.19999998807907104,
+        "scaled_max": 0.9987999796867371,
+        "scaled_mean": 0.2601226270198822,
+        "scaled_std": 0.1306106597185135,
+        "scaled_p25": 0.18689998984336853,
+        "scaled_p50": 0.25439998507499695,
+        "scaled_p75": 0.3384999930858612,
+        "valid_scaled_pixels": 4452646,
+        "valid_scaled_fraction": 0.5187040710032206,
+        "below_valid_min": 0,
+        "above_valid_max": 0
+      },
+      "qa_stats": {
+        "composite_date": "2023-06-10",
+        "total_pixels": 8584174,
+        "fill_pixels": 2590288,
+        "fill_fraction": 0.30175157213728426,
+        "unique_values": 204,
+        "modland_qa": {
+          "produced_good_quality": 2788172,
+          "produced_other_quality": 1042916,
+          "not_produced_cloud": 621524,
+          "not_produced_other": 1541274
+        },
+        "vi_usefulness": {
+          "best_quality": 0,
+          "good_quality": 1842957,
+          "ok_quality": 1399960,
+          "poor_quality": 586721,
+          "marginal_quality": 221175,
+          "snow_ice": 192081,
+          "cloudy": 78543,
+          "not_useful_other": 82866
+        },
+        "aerosol_quantity": {
+          "low": 1385981,
+          "high": 4607905
+        },
+        "adjacent_cloud": {
+          "no": 3342842,
+          "yes": 2651044
+        },
+        "atmosphere_brdf": {
+          "no_correction": 3738845,
+          "correction_applied": 2255041
+        },
+        "mixed_clouds": {
+          "no": 4473171,
+          "yes": 1520715
+        },
+        "land_water_mask": {
+          "land_desert": 313677,
+          "land_no_desert": 1535801,
+          "inland_water": 4017252,
+          "sea_water": 127156
+        },
+        "possible_snow_ice": {
+          "no": 5587275,
+          "yes": 406611
+        },
+        "possible_shadow": {
+          "no": 5946473,
+          "yes": 47413
+        },
+        "cirrus_detected": {
+          "no": 4473171,
+          "yes": 1520715
+        },
+        "internal_cloud_algo": {
+          "no": 4265135,
+          "yes": 1728751
+        }
+      },
+      "issues": []
+    },
+    {
+      "composite_date": "2023-06-26",
+      "ndvi_file": "data\\raw\\modis\\MOD13Q1\\2023\\06\\NDVI\\MOD13Q1.061__250m_16_days_NDVI_20230626T000000_aid0001.tif",
+      "qa_file": "data\\raw\\modis\\MOD13Q1\\2023\\06\\QA\\MOD13Q1.061__250m_16_days_VI_Quality_20230626T000000_aid0001.tif",
+      "ndvi_info": {
+        "file_path": "data\\raw\\modis\\MOD13Q1\\2023\\06\\NDVI\\MOD13Q1.061__250m_16_days_NDVI_20230626T000000_aid0001.tif",
+        "layer": "NDVI",
+        "composite_date": "2023-06-26",
+        "width": 3886,
+        "height": 2209,
+        "band_count": 1,
+        "dtype": "int16",
+        "crs_wkt": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"unknown\",SPHEROID[\"unknown\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "crs_proj4": "+proj=sinu +lon_0=0 +x_0=0 +y_0=0 +R=6371007.181 +units=m +no_defs=True",
+        "transform": [
+          231.6563582625,
+          0.0,
+          6879498.871321462,
+          0.0,
+          -231.6563582625,
+          2746749.439918462,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pixel_size_m": [
+          231.6563582625,
+          231.6563582625
+        ],
+        "bounds": {
+          "left": 6879498.871321462,
+          "bottom": 2235020.5445165997,
+          "right": 7779715.479529537,
+          "top": 2746749.439918462
+        },
+        "nodata": -3000.0,
+        "scale_factor": 0.0001,
+        "offset": 0.0,
+        "tags": {
+          "add_offset": "0.0",
+          "scale_factor": "0.0001",
+          "units": "NDVI",
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "qa_info": {
+        "file_path": "data\\raw\\modis\\MOD13Q1\\2023\\06\\QA\\MOD13Q1.061__250m_16_days_VI_Quality_20230626T000000_aid0001.tif",
+        "layer": "VI_Quality",
+        "composite_date": "2023-06-26",
+        "width": 3886,
+        "height": 2209,
+        "band_count": 1,
+        "dtype": "uint16",
+        "crs_wkt": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"unknown\",SPHEROID[\"unknown\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "crs_proj4": "+proj=sinu +lon_0=0 +x_0=0 +y_0=0 +R=6371007.181 +units=m +no_defs=True",
+        "transform": [
+          231.6563582625,
+          0.0,
+          6879498.871321462,
+          0.0,
+          -231.6563582625,
+          2746749.439918462,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pixel_size_m": [
+          231.6563582625,
+          231.6563582625
+        ],
+        "bounds": {
+          "left": 6879498.871321462,
+          "bottom": 2235020.5445165997,
+          "right": 7779715.479529537,
+          "top": 2746749.439918462
+        },
+        "nodata": 65535.0,
+        "scale_factor": 1.0,
+        "offset": 0.0,
+        "tags": {
+          "add_offset": "0",
+          "scale_factor": "1",
+          "units": "NA",
+          "AREA_OR_POINT": "Area"
+        }
+      },
+      "ndvi_stats": {
+        "composite_date": "2023-06-26",
+        "total_pixels": 8584174,
+        "fill_pixels": 4149796,
+        "fill_fraction": 0.48342403124633776,
+        "raw_min": -2000,
+        "raw_max": 9995,
+        "raw_mean": 2650.9836942182196,
+        "raw_std": 1758.5574287813413,
+        "raw_p25": 1417.0,
+        "raw_p50": 2473.0,
+        "raw_p75": 3715.0,
+        "scaled_min": -0.19999998807907104,
+        "scaled_max": 0.9994999766349792,
+        "scaled_mean": 0.26509836316108704,
+        "scaled_std": 0.17585574090480804,
+        "scaled_p25": 0.14169999957084656,
+        "scaled_p50": 0.24729999899864197,
+        "scaled_p75": 0.3714999854564667,
+        "valid_scaled_pixels": 4434378,
+        "valid_scaled_fraction": 0.5165759687536623,
+        "below_valid_min": 0,
+        "above_valid_max": 0
+      },
+      "qa_stats": {
+        "composite_date": "2023-06-26",
+        "total_pixels": 8584174,
+        "fill_pixels": 2590220,
+        "fill_fraction": 0.30174365058303804,
+        "unique_values": 194,
+        "modland_qa": {
+          "produced_good_quality": 108010,
+          "produced_other_quality": 761917,
+          "not_produced_cloud": 3564451,
+          "not_produced_other": 1559576
+        },
+        "vi_usefulness": {
+          "best_quality": 0,
+          "good_quality": 48241,
+          "ok_quality": 194685,
+          "poor_quality": 1699104,
+          "marginal_quality": 636659,
+          "snow_ice": 329920,
+          "cloudy": 694697,
+          "not_useful_other": 296957
+        },
+        "aerosol_quantity": {
+          "low": 3245117,
+          "high": 2748837
+        },
+        "adjacent_cloud": {
+          "no": 2731020,
+          "yes": 3262934
+        },
+        "atmosphere_brdf": {
+          "no_correction": 3037612,
+          "correction_applied": 2956342
+        },
+        "mixed_clouds": {
+          "no": 4472392,
+          "yes": 1521562
+        },
+        "land_water_mask": {
+          "land_desert": 231894,
+          "land_no_desert": 1605183,
+          "inland_water": 3013626,
+          "sea_water": 1143251
+        },
+        "possible_snow_ice": {
+          "no": 5599681,
+          "yes": 394273
+        },
+        "possible_shadow": {
+          "no": 5946501,
+          "yes": 47453
+        },
+        "cirrus_detected": {
+          "no": 4472392,
+          "yes": 1521562
+        },
+        "internal_cloud_algo": {
+          "no": 3928068,
+          "yes": 2065886
+        }
+      },
+      "issues": []
+    }
+  ]
+}

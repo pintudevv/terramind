@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-09T23:42:01.591521",
+  "phase": "Phase 5",
+  "smap": {
+    "granules_inspected": 92,
+    "total_variables": 0,
+    "key_soil_moisture_variables": {
+      "surface_sm": "sm_surface (0-5 cm, m3/m3)",
+      "rootzone_sm": "sm_rootzone (0-100 cm, m3/m3)",
+      "profile_sm": "sm_profile (0 to bedrock, m3/m3)"
+    },
+    "soil_moisture_summary": {
+      "sm_surface": {
+        "valid_fraction_mean": 0.2690332576191158,
+        "valid_fraction_min": 0.26903325761911573,
+        "valid_fraction_max": 0.26903325761911573,
+        "mean_of_means": 0.19611032096588094,
+        "global_min": 7.673742948099971e-05,
+        "global_max": 0.9052926898002625
+      },
+      "sm_rootzone": {
+        "valid_fraction_mean": 0.2690332576191158,
+        "valid_fraction_min": 0.26903325761911573,
+        "valid_fraction_max": 0.26903325761911573,
+        "mean_of_means": 0.23308694573200267,
+        "global_min": 0.005476623773574829,
+        "global_max": 0.931280791759491
+      },
+      "sm_profile": {
+        "valid_fraction_mean": 0.2690332576191158,
+        "valid_fraction_min": 0.26903325761911573,
+        "valid_fraction_max": 0.26903325761911573,
+        "mean_of_means": 0.24865083509813185,
+        "global_min": 0.00665504252538085,
+        "global_max": 0.9297797083854675
+      }
+    },
+    "fill_fraction_overall": 0.7309667423808842,
+    "valid_fraction_overall": 0.2690332576191158,
+    "common_issues": {}
+  },
+  "modis": {
+    "composites_inspected": 3,
+    "composite_dates": [
+      "2023-05-25",
+      "2023-06-10",
+      "2023-06-26"
+    ],
+    "ndvi_summary": {
+      "mean_of_scaled_means": 0.26307442784309387,
+      "fill_fraction_mean": 0.4821003938954018,
+      "valid_scaled_fraction_mean": 0.5178996061045983
+    },
+    "qa_summary": {
+      "total_pixels": 25752522,
+      "total_fill_pixels": 7770161,
+      "fill_fraction": 0.3017242738400534,
+      "bit_field_totals": {
+        "modland_qa": {
+          "produced_good_quality": 6408926,
+          "produced_other_quality": 2525823,
+          "not_produced_cloud": 4402408,
+          "not_produced_other": 4645204
+        },
+        "vi_usefulness": {
+          "best_quality": 0,
+          "good_quality": 5364492,
+          "ok_quality": 2261920,
+          "poor_quality": 2474264,
+          "marginal_quality": 927375,
+          "snow_ice": 559445,
+          "cloudy": 781613,
+          "not_useful_other": 384846
+        },
+        "aerosol_quantity": {
+          "low": 5504085,
+          "high": 12478276
+        },
+        "adjacent_cloud": {
+          "no": 9813764,
+          "yes": 8168597
+        },
+        "atmosphere_brdf": {
+          "no_correction": 11141426,
+          "correction_applied": 6840935
+        },
+        "mixed_clouds": {
+          "no": 13418085,
+          "yes": 4564276
+        },
+        "land_water_mask": {
+          "land_desert": 853660,
+          "land_no_desert": 4664186,
+          "inland_water": 11190563,
+          "sea_water": 1273952
+        },
+        "possible_snow_ice": {
+          "no": 16794439,
+          "yes": 1187922
+        },
+        "possible_shadow": {
+          "no": 17840658,
+          "yes": 141703
+        },
+        "cirrus_detected": {
+          "no": 13418085,
+          "yes": 4564276
+        },
+        "internal_cloud_algo": {
+          "no": 12639800,
+          "yes": 5342561
+        }
+      }
+    },
+    "common_issues": {}
+  }
+}
