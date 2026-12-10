@@ -1,0 +1,99 @@
+{
+  "validation_date": "2026-12-10",
+  "modis_composites": [
+    {
+      "composite_date": "2023-05-25",
+      "composite_start": "2023-05-25",
+      "composite_end": "2023-06-09",
+      "duration_days": 16,
+      "smap_granules_available": 9,
+      "smap_dates": [
+        "2023-06-01", "2023-06-02", "2023-06-03", "2023-06-04", "2023-06-05",
+        "2023-06-06", "2023-06-07", "2023-06-08", "2023-06-09"
+      ],
+      "missing_smap_dates": [
+        "2023-05-25", "2023-05-26", "2023-05-27", "2023-05-28",
+        "2023-05-29", "2023-05-30", "2023-05-31"
+      ],
+      "coverage_fraction": 0.5625,
+      "aggregation": {
+        "method": "mean",
+        "smap_surface_mean": 0.20284481346607208,
+        "smap_surface_median": 0.18238279223442078,
+        "smap_surface_std": 0.13949473202228546,
+        "smap_rootzone_mean": 0.23931507766246796,
+        "smap_rootzone_median": 0.21568714082241058,
+        "smap_rootzone_std": 0.1655379831790924,
+        "valid_smap_days": 9,
+        "total_composite_days": 16
+      }
+    },
+    {
+      "composite_date": "2023-06-10",
+      "composite_start": "2023-06-10",
+      "composite_end": "2023-06-25",
+      "duration_days": 16,
+      "smap_granules_available": 16,
+      "smap_dates": [
+        "2023-06-10", "2023-06-11", "2023-06-12", "2023-06-13", "2023-06-14",
+        "2023-06-15", "2023-06-16", "2023-06-17", "2023-06-18", "2023-06-19",
+        "2023-06-20", "2023-06-21", "2023-06-22", "2023-06-23", "2023-06-24",
+        "2023-06-25"
+      ],
+      "missing_smap_dates": [],
+      "coverage_fraction": 1.0,
+      "aggregation": {
+        "method": "mean",
+        "smap_surface_mean": 0.19995638728141785,
+        "smap_surface_median": 0.18047089874744415,
+        "smap_surface_std": 0.13619482517242432,
+        "smap_rootzone_mean": 0.2370864301919937,
+        "smap_rootzone_median": 0.212594673037529,
+        "smap_rootzone_std": 0.16381491720676422,
+        "valid_smap_days": 16,
+        "total_composite_days": 16
+      }
+    },
+    {
+      "composite_date": "2023-06-26",
+      "composite_start": "2023-06-26",
+      "composite_end": "2023-07-11",
+      "duration_days": 16,
+      "smap_granules_available": 16,
+      "smap_dates": [
+        "2023-06-26", "2023-06-27", "2023-06-28", "2023-06-29", "2023-06-30",
+        "2023-07-01", "2023-07-02", "2023-07-03", "2023-07-04", "2023-07-05",
+        "2023-07-06", "2023-07-07", "2023-07-08", "2023-07-09", "2023-07-10",
+        "2023-07-11"
+      ],
+      "missing_smap_dates": [],
+      "coverage_fraction": 1.0,
+      "aggregation": {
+        "method": "mean",
+        "smap_surface_mean": 0.20027998089790344,
+        "smap_surface_median": 0.18273226916790009,
+        "smap_surface_std": 0.13268063962459564,
+        "smap_rootzone_mean": 0.2355470061302185,
+        "smap_rootzone_median": 0.21030040085315704,
+        "smap_rootzone_std": 0.16181227564811707,
+        "valid_smap_days": 16,
+        "total_composite_days": 16
+      }
+    }
+  ],
+  "summary": {
+    "total_composite_days": 48,
+    "total_smap_granules_in_window": 92,
+    "average_coverage_fraction": 0.8541666666666666,
+    "gaps": {
+      "may_25_to_may_31": "7 days missing SMAP data (SMAP window starts Jun 1)",
+      "july_august": "SMAP data exists (Jul 12 - Aug 31) but no MODIS composites in this period"
+    }
+  },
+  "verification": {
+    "no_smap_outside_intervals": true,
+    "no_duplicate_daily_granules": true,
+    "inclusive_bounds_correct": true,
+    "aggregation_method": "mean of daily SMAP values"
+  }
+}

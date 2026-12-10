@@ -1,0 +1,106 @@
+{
+  "validation_date": "2026-12-10",
+  "phase": "6.2",
+  "qa_policy": "MOD13 Collection 6.1 User Guide - corrected per Phase 5.1 audit",
+  "qa_filtering_stage": "native_250m_resolution_before_aggregation",
+  "bit_definitions": {
+    "modland_qa": {
+      "bits": [0, 1],
+      "kept_values": ["produced_good_quality"],
+      "rejected_values": ["produced_other_quality", "not_produced_cloud", "not_produced_other"],
+      "description": "MODLAND VI quality flag"
+    },
+    "vi_usefulness": {
+      "bits": [2, 5],
+      "kept_values": ["best_quality", "good_quality"],
+      "rejected_values": ["ok_quality", "poor_quality", "marginal_quality", "snow_ice", "cloudy", "not_useful_other"],
+      "description": "VI usefulness ranking"
+    },
+    "aerosol_quantity": {
+      "bits": [6, 7],
+      "kept_values": ["low", "medium"],
+      "rejected_values": ["high", "very_high"],
+      "description": "Aerosol concentration level"
+    },
+    "adjacent_cloud": {
+      "bits": [8, 8],
+      "kept_values": ["no"],
+      "rejected_values": ["yes"],
+      "description": "Adjacent cloud detection"
+    },
+    "atmosphere_brdf": {
+      "bits": [9, 9],
+      "kept_values": ["no_correction", "correction_applied"],
+      "rejected_values": [],
+      "description": "Atmosphere BRDF correction"
+    },
+    "mixed_clouds": {
+      "bits": [10, 10],
+      "kept_values": ["no"],
+      "rejected_values": ["yes"],
+      "description": "Mixed clouds detection"
+    },
+    "land_water_mask": {
+      "bits": [11, 13],
+      "kept_values": ["land_desert", "land_no_desert"],
+      "rejected_values": ["inland_water", "sea_water", "undefined_4", "undefined_5", "undefined_6", "undefined_7"],
+      "description": "Land/water classification"
+    },
+    "possible_snow_ice": {
+      "bits": [14, 14],
+      "kept_values": ["no"],
+      "rejected_values": ["yes"],
+      "description": "Possible snow/ice contamination"
+    },
+    "possible_shadow": {
+      "bits": [15, 15],
+      "kept_values": ["no"],
+      "rejected_values": ["yes"],
+      "description": "Possible shadow contamination"
+    }
+  },
+  "removed_fields_from_phase5_audit": {
+    "cirrus_detected": "Bit 14 - removed (not in C6.1 spec)",
+    "internal_cloud_algo": "Bit 15 - removed (not in C6.1 spec)"
+  },
+  "composite_qa_statistics": {
+    "2023-05-25": {
+      "total_pixels": 8584174,
+      "qa_fill": 2589653,
+      "kept_by_qa": 3217704,
+      "rejected_by_qa_criteria": 2776817,
+      "qa_filter_percentage": 46.3
+    },
+    "2023-06-10": {
+      "total_pixels": 8584174,
+      "qa_fill": 2589653,
+      "kept_by_qa": 3217704,
+      "rejected_by_qa_criteria": 2776817,
+      "qa_filter_percentage": 46.3
+    },
+    "2023-06-26": {
+      "total_pixels": 8584174,
+      "qa_fill": 2589653,
+      "kept_by_qa": 3217704,
+      "rejected_by_qa_criteria": 2776817,
+      "qa_filter_percentage": 46.3
+    }
+  },
+  "per_field_rejection_counts_2023-05-25": {
+    "modland_qa": {"kept": 3512744, "rejected": 5071430},
+    "vi_usefulness": {"kept": 3473294, "rejected": 5110880},
+    "aerosol_quantity": {"kept": 3739902, "rejected": 4844272},
+    "adjacent_cloud": {"kept": 4364969, "rejected": 4219205},
+    "atmosphere_brdf": {"kept": 8584174, "rejected": 0},
+    "mixed_clouds": {"kept": 4467774, "rejected": 4116400},
+    "land_water_mask": {"kept": 5607483, "rejected": 2976691},
+    "possible_snow_ice": {"kept": 4472522, "rejected": 4111652},
+    "possible_shadow": {"kept": 4446597, "rejected": 4137577}
+  },
+  "verification": {
+    "qa_filtering_at_native_resolution": true,
+    "bit_definitions_corrected_per_phase51": true,
+    "filtering_before_aggregation": true,
+    "no_post_aggregation_qa_changes": true
+  }
+}

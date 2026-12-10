@@ -1,0 +1,71 @@
+{
+  "smap": {
+    "sm_surface": {
+      "n_granules": 92,
+      "overall_missing_fraction": 0.0,
+      "overall_valid_count": 154994700
+    },
+    "sm_rootzone": {
+      "n_granules": 92,
+      "overall_missing_fraction": 0.0,
+      "overall_valid_count": 154994700
+    },
+    "sm_profile": {
+      "n_granules": 92,
+      "overall_missing_fraction": 0.0,
+      "overall_valid_count": 154994700
+    },
+    "sm_surface_wetness": {
+      "n_granules": 92,
+      "overall_missing_fraction": 0.0,
+      "overall_valid_count": 154994700
+    },
+    "sm_rootzone_wetness": {
+      "n_granules": 92,
+      "overall_missing_fraction": 0.0,
+      "overall_valid_count": 154994700
+    },
+    "sm_profile_wetness": {
+      "n_granules": 92,
+      "overall_missing_fraction": 0.0,
+      "overall_valid_count": 154994700
+    }
+  },
+  "modis": {
+    "2023-05-25": {
+      "valid_cells": 0,
+      "missing_cells": 0,
+      "qa_filtered_pct": NaN,
+      "spatial_coverage_pct": NaN
+    },
+    "2023-06-10": {
+      "valid_cells": 0,
+      "missing_cells": 0,
+      "qa_filtered_pct": NaN,
+      "spatial_coverage_pct": NaN
+    },
+    "2023-06-26": {
+      "valid_cells": 0,
+      "missing_cells": 0,
+      "qa_filtered_pct": NaN,
+      "spatial_coverage_pct": NaN
+    }
+  },
+  "temporal_alignment": {
+    "composites": 3,
+    "smap_granules": 92,
+    "avg_coverage": 0.8541666666666666
+  },
+  "boundary": {
+    "type": "provisional_bbox",
+    "bbox": [
+      68.1,
+      20.1,
+      74.5,
+      24.7
+    ],
+    "true_pixels": 4108,
+    "total_pixels": 6262144,
+    "license_verified": false
+  }
+}

@@ -33,21 +33,18 @@ QA_FILL_VALUE = 65535
 QA_VALID_MIN = 0
 QA_VALID_MAX = 65534
 
-# Official MOD13Q1 QA bit field definitions (from MOD13 User Guide, Collection 6)
+# Official MOD13Q1 QA bit field definitions (from MOD13 User Guide, Collection 6.1)
 # VI Quality flags bit layout (16-bit unsigned integer):
-# Bits 0-1: MODLAND QA bits (00=good, 01=other, 10=not produced, 11=not produced)
-# Bits 2-5: VI usefulness (0000=best, ... 1000=not useful)
-# Bit 6: Aerosol quantity (0=low, 1=high)
-# Bit 7: Adjacent cloud detected (0=no, 1=yes)
-# Bit 8: Atmosphere BRDF correction (0=no, 1=yes)
-# Bit 9: Mixed clouds (0=no, 1=yes)
-# Bits 10-11: Land/water mask
-# Bit 12: Possible snow/ice (0=no, 1=yes)
-# Bit 13: Possible shadow (0=no, 1=yes)
-# Bit 14: Cirrus detected (0=no, 1=yes)
-# Bit 15: Internal cloud algorithm flag (0=no, 1=yes)
+# Bits 0-1: MODLAND VI quality
+# Bits 2-5: VI usefulness
+# Bits 6-7: Aerosol quantity
+# Bit 8: Adjacent cloud detected
+# Bit 9: Atmosphere BRDF correction
+# Bit 10: Mixed clouds
+# Bits 11-13: Land/water mask
+# Bit 14: Possible snow/ice
+# Bit 15: Possible shadow
 
-# Type: ignore is used because the dict has mixed value types (tuple[int, int] for "bits" and dict[int, str] for "values")
 QA_BIT_DEFINITIONS: dict[str, dict[str, tuple[int, int] | dict[int, str]]] = {
     "modland_qa": {
         "bits": (0, 1),
@@ -72,43 +69,44 @@ QA_BIT_DEFINITIONS: dict[str, dict[str, tuple[int, int] | dict[int, str]]] = {
         },
     },
     "aerosol_quantity": {
-        "bits": (6, 6),
-        "values": {0: "low", 1: "high"},
+        "bits": (6, 7),
+        "values": {
+            0: "low",
+            1: "medium",
+            2: "high",
+            3: "very_high",
+        },
     },
     "adjacent_cloud": {
-        "bits": (7, 7),
+        "bits": (8, 8),
         "values": {0: "no", 1: "yes"},
     },
     "atmosphere_brdf": {
-        "bits": (8, 8),
+        "bits": (9, 9),
         "values": {0: "no_correction", 1: "correction_applied"},
     },
     "mixed_clouds": {
-        "bits": (9, 9),
+        "bits": (10, 10),
         "values": {0: "no", 1: "yes"},
     },
     "land_water_mask": {
-        "bits": (10, 11),
+        "bits": (11, 13),
         "values": {
             0: "land_desert",
             1: "land_no_desert",
             2: "inland_water",
             3: "sea_water",
+            4: "undefined_4",
+            5: "undefined_5",
+            6: "undefined_6",
+            7: "undefined_7",
         },
     },
     "possible_snow_ice": {
-        "bits": (12, 12),
-        "values": {0: "no", 1: "yes"},
-    },
-    "possible_shadow": {
-        "bits": (13, 13),
-        "values": {0: "no", 1: "yes"},
-    },
-    "cirrus_detected": {
         "bits": (14, 14),
         "values": {0: "no", 1: "yes"},
     },
-    "internal_cloud_algo": {
+    "possible_shadow": {
         "bits": (15, 15),
         "values": {0: "no", 1: "yes"},
     },
@@ -244,8 +242,6 @@ class QASamplingStats:
     land_water_mask_counts: dict[str, int]
     possible_snow_ice_counts: dict[str, int]
     possible_shadow_counts: dict[str, int]
-    cirrus_detected_counts: dict[str, int]
-    internal_cloud_algo_counts: dict[str, int]
 
     def to_dict(self) -> dict[str, Any]:
         def _convert(v: Any) -> Any:
@@ -272,8 +268,6 @@ class QASamplingStats:
             "land_water_mask": _convert(self.land_water_mask_counts),
             "possible_snow_ice": _convert(self.possible_snow_ice_counts),
             "possible_shadow": _convert(self.possible_shadow_counts),
-            "cirrus_detected": _convert(self.cirrus_detected_counts),
-            "internal_cloud_algo": _convert(self.internal_cloud_algo_counts),
         }
 
 
@@ -513,8 +507,6 @@ def compute_qa_stats(file_path: Path, composite_date: str) -> QASamplingStats:
         land_water_mask_counts=field_counts.get("land_water_mask", {}),
         possible_snow_ice_counts=field_counts.get("possible_snow_ice", {}),
         possible_shadow_counts=field_counts.get("possible_shadow", {}),
-        cirrus_detected_counts=field_counts.get("cirrus_detected", {}),
-        internal_cloud_algo_counts=field_counts.get("internal_cloud_algo", {}),
     )
 
 
@@ -637,8 +629,6 @@ def build_cross_composite_summary(inspections: list[CompositeInspection]) -> dic
             ("land_water_mask", ins.qa_stats.land_water_mask_counts),
             ("possible_snow_ice", ins.qa_stats.possible_snow_ice_counts),
             ("possible_shadow", ins.qa_stats.possible_shadow_counts),
-            ("cirrus_detected", ins.qa_stats.cirrus_detected_counts),
-            ("internal_cloud_algo", ins.qa_stats.internal_cloud_algo_counts),
         ]:
             for label, count in counts.items():
                 qa_field_totals[field_name][label] += count

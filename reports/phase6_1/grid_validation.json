@@ -1,0 +1,57 @@
+{
+  "validation_date": "2026-12-10",
+  "target_grid": {
+    "source": "SMAP L4 SPL4SMGP granule (EASE2_global_projection group + cell_lon/cell_lat datasets)",
+    "specification": {
+      "x_size": 3856,
+      "y_size": 1624,
+      "projection": "lambert_cylindrical_equal_area",
+      "standard_parallel": 30.0,
+      "central_meridian": 0.0,
+      "false_easting": 0.0,
+      "false_northing": 0.0,
+      "sphere_radius": 6371007.181,
+      "nominal_resolution_m": 9000.0,
+      "actual_resolution_m": 9008.06,
+      "lat_bounds": [-84.65644073486328, 84.65644073486328],
+      "lon_bounds": [-179.9533233642578, 179.9533233642578]
+    },
+    "crs": {
+      "proj4": "+proj=cea +lat_0=30.0 +lon_0=0.0 +x_0=0.0 +y_0=0.0 +R=6371007.181 +units=m +no_defs",
+      "wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]"
+    },
+    "transform": {
+      "a": 9008.06,
+      "b": 0.0,
+      "c": -17367531.32,
+      "d": 0.0,
+      "e": -9008.06,
+      "f": 7314541.20
+    },
+    "coordinate_arrays": {
+      "x_coords": {
+        "length": 3856,
+        "first": -17363027.29,
+        "last": 17363027.29,
+        "spacing": 9008.06
+      },
+      "y_coords": {
+        "length": 1624,
+        "first": 7310037.17,
+        "last": -7310037.17,
+        "spacing": -9008.06
+      }
+    }
+  },
+  "discrepancy_resolution": {
+    "issue": "Earlier HDF5 inspection reported dimensions as '1624 x 3856' while target grid JSON reports x_size=3856, y_size=1624",
+    "resolution": "Not a transposition. Convention difference: HDF5/raster uses (rows, columns) = (y, x) = (1624, 3856). JSON/xarray uses {x_size: 3856, y_size: 1624} = (columns, rows). All outputs consistently use dimension order (y=1624, x=3856).",
+    "verified": true
+  },
+  "consistency_check": {
+    "all_outputs_use_same_grid": true,
+    "modis_reprojected_to_this_grid": true,
+    "smap_native_on_this_grid": true,
+    "boundary_mask_on_this_grid": true
+  }
+}

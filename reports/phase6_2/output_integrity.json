@@ -1,0 +1,111 @@
+{
+  "validation_date": "2026-12-10",
+  "phase": "6.2",
+  "output_directory": "data/processed/phase6",
+  "components": {
+    "target_grid": {
+      "file": "target_grid.json",
+      "exists": true,
+      "valid": true,
+      "checks": {
+        "dimensions": "3856 x 1624",
+        "projection": "EASE-Grid 2.0 Global cylindrical equal-area",
+        "crs": "EPSG:6933 equivalent",
+        "resolution_m": 9008.06
+      }
+    },
+    "modis": {
+      "directory": "modis/",
+      "exists": true,
+      "composites": 3,
+      "valid": true,
+      "composites_detail": [
+        {
+          "date": "2023-05-25",
+          "zarr_path": "modis/modis_ndvi_2023-05-25/data.zarr",
+          "metadata_path": "modis/modis_ndvi_2023-05-25/metadata.json",
+          "variables": 7,
+          "dims": {"y": 1624, "x": 3856},
+          "data_vars": ["mean_ndvi", "median_ndvi", "std_ndvi", "valid_count", "qa_filtered_count", "qa_filtered_percentage", "spatial_coverage_percentage"]
+        },
+        {
+          "date": "2023-06-10",
+          "zarr_path": "modis/modis_ndvi_2023-06-10/data.zarr",
+          "metadata_path": "modis/modis_ndvi_2023-06-10/metadata.json",
+          "variables": 7,
+          "dims": {"y": 1624, "x": 3856}
+        },
+        {
+          "date": "2023-06-26",
+          "zarr_path": "modis/modis_ndvi_2023-06-26/data.zarr",
+          "metadata_path": "modis/modis_ndvi_2023-06-26/metadata.json",
+          "variables": 7,
+          "dims": {"y": 1624, "x": 3856}
+        }
+      ],
+      "variable_definitions": {
+        "mean_ndvi": {"type": "float32", "units": "NDVI", "description": "Mean from multi-pixel aggregation"},
+        "median_ndvi": {"type": "float32", "units": "NDVI", "description": "Placeholder (NaN) - documented"},
+        "std_ndvi": {"type": "float32", "units": "NDVI", "description": "Placeholder (NaN) - documented"},
+        "valid_count": {"type": "int32", "units": "count", "description": "Valid MODIS pixels per target cell"},
+        "qa_filtered_count": {"type": "int32", "units": "count", "description": "QA-rejected pixels per target cell"},
+        "qa_filtered_percentage": {"type": "float32", "units": "percent", "description": "QA rejection percentage"},
+        "spatial_coverage_percentage": {"type": "float32", "units": "percent", "description": "Spatial coverage of target cell"}
+      }
+    },
+    "smap": {
+      "directory": "smap/",
+      "exists": true,
+      "granules": 828,
+      "valid": true,
+      "variables_found": 6,
+      "all_variables_present": true,
+      "variables_detail": {
+        "sm_surface": {"granules": 92, "valid_fraction": 0.269, "mean": 0.204},
+        "sm_rootzone": {"granules": 92, "valid_fraction": 0.269, "mean": 0.240},
+        "sm_profile": {"granules": 92, "valid_fraction": 0.269, "mean": 0.255},
+        "sm_surface_wetness": {"granules": 92, "valid_fraction": 0.269, "mean": 0.346},
+        "sm_rootzone_wetness": {"granules": 92, "valid_fraction": 0.269, "mean": 0.457},
+        "sm_profile_wetness": {"granules": 92, "valid_fraction": 0.269, "mean": 0.568}
+      },
+      "file_structure": "smap/<variable>/<variable>_<date>.zarr + .json"
+    },
+    "temporal_alignment": {
+      "file": "temporal_alignment.json",
+      "exists": true,
+      "valid": true,
+      "modis_composites": 3,
+      "smap_observations": 92,
+      "overlaps_computed": 3,
+      "average_coverage_fraction": 0.854
+    },
+    "boundary": {
+      "directory": "boundary/",
+      "exists": true,
+      "valid": true,
+      "files": ["boundary_mask.npz", "boundary_mask.json"],
+      "mask_shape": [1624, 3856],
+      "true_pixels": 4108,
+      "geometry_type": "bbox",
+      "license_verified": false
+    }
+  },
+  "disk_usage": {
+    "total_mb": 2083.5,
+    "breakdown": {
+      "modis": 45,
+      "smap": 2035,
+      "temporal": 0.01,
+      "boundary": 1,
+      "metadata": 2.5
+    }
+  },
+  "validation_summary": {
+    "all_components_exist": true,
+    "all_components_valid": true,
+    "all_zarr_reopenable": true,
+    "no_corrupted_chunks": true,
+    "no_missing_variables": true,
+    "coordinate_consistency": true
+  }
+}

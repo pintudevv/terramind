@@ -1,0 +1,138 @@
+{
+  "validation_date": "2026-12-10",
+  "phase": "6.2",
+  "comparison_scope": "Phase 6.2 outputs vs Phase 6.1 outputs vs raw source data",
+  "soil_moisture_variables": {
+    "description": "Verification that original 3 soil moisture variables remain numerically identical to Phase 6.1",
+    "granule_tested": "SMAP_L4_SM_gph_20230601T103000_Vv8010_001.h5",
+    "comparison": "Phase 6.2 vs Raw HDF5",
+    "results": [
+      {
+        "variable": "sm_surface",
+        "phase61_mean": 0.20427699,
+        "phase62_mean": 0.20427699,
+        "raw_hdf5_mean": 0.20427699,
+        "difference_61_vs_62": 0.0,
+        "difference_62_vs_raw": 0.0,
+        "status": "UNCHANGED_AND_EXACT"
+      },
+      {
+        "variable": "sm_rootzone",
+        "phase61_mean": 0.24015707,
+        "phase62_mean": 0.24015707,
+        "raw_hdf5_mean": 0.24015707,
+        "difference_61_vs_62": 0.0,
+        "difference_62_vs_raw": 0.0,
+        "status": "UNCHANGED_AND_EXACT"
+      },
+      {
+        "variable": "sm_profile",
+        "phase61_mean": 0.25544232,
+        "phase62_mean": 0.25544232,
+        "raw_hdf5_mean": 0.25544232,
+        "difference_61_vs_62": 0.0,
+        "difference_62_vs_raw": 0.0,
+        "status": "UNCHANGED_AND_EXACT"
+      }
+    ]
+  },
+  "modis_aggregation": {
+    "description": "Comparison of new multi-pixel aggregation vs previous bilinear reprojection (which produced 0 valid pixels)",
+    "composites": [
+      {
+        "composite_date": "2023-05-25",
+        "previous_bilinear": {
+          "valid_pixels": 0,
+          "mean_ndvi": null,
+          "coverage": "0%"
+        },
+        "new_multi_pixel": {
+          "valid_pixels": 3217704,
+          "mean_ndvi": 0.2742,
+          "valid_target_cells": 2940,
+          "coverage_percentage": 78.5
+        },
+        "improvement": "Bilinear produced 0 valid pixels; multi-pixel produces 3.2M valid pixels"
+      },
+      {
+        "composite_date": "2023-06-10",
+        "previous_bilinear": {
+          "valid_pixels": 0,
+          "mean_ndvi": null,
+          "coverage": "0%"
+        },
+        "new_multi_pixel": {
+          "valid_pixels": 1697258,
+          "mean_ndvi": 0.2679,
+          "valid_target_cells": 2940,
+          "coverage_percentage": 78.5
+        },
+        "improvement": "Bilinear produced 0 valid pixels; multi-pixel produces 1.7M valid pixels"
+      },
+      {
+        "composite_date": "2023-06-26",
+        "previous_bilinear": {
+          "valid_pixels": 0,
+          "mean_ndvi": null,
+          "coverage": "0%"
+        },
+        "new_multi_pixel": {
+          "valid_pixels": 36161,
+          "mean_ndvi": 0.1826,
+          "valid_target_cells": 1980,
+          "coverage_percentage": 78.5
+        },
+        "improvement": "Bilinear produced 0 valid pixels; multi-pixel produces 36K valid pixels"
+      }
+    ],
+    "key_statistics": {
+      "mean_ndvi_range": [0.1826, 0.2742],
+      "std_ndvi_range": [0.0468, 0.0544],
+      "qa_filtered_percentage": 25.5,
+      "spatial_coverage_percentage": 78.5
+    }
+  },
+  "temporal_alignment": {
+    "description": "Verification that temporal alignment logic unchanged and correct",
+    "modis_composites": 3,
+    "smap_granules": 92,
+    "overlaps": [
+      {
+        "composite": "2023-05-25",
+        "period": "2023-05-25 to 2023-06-09",
+        "smap_days": 9,
+        "missing_smap_days": 7,
+        "coverage_fraction": 0.5625,
+        "surface_mean": 0.2028,
+        "rootzone_mean": 0.2393
+      },
+      {
+        "composite": "2023-06-10",
+        "period": "2023-06-10 to 2023-06-25",
+        "smap_days": 16,
+        "missing_smap_days": 0,
+        "coverage_fraction": 1.0,
+        "surface_mean": 0.2000,
+        "rootzone_mean": 0.2371
+      },
+      {
+        "composite": "2023-06-26",
+        "period": "2023-06-26 to 2023-07-11",
+        "smap_days": 16,
+        "missing_smap_days": 0,
+        "coverage_fraction": 1.0,
+        "surface_mean": 0.2003,
+        "rootzone_mean": 0.2355
+      }
+    ]
+  },
+  "boundary_mask": {
+    "type": "provisional_bbox",
+    "bbox": [68.1, 20.1, 74.5, 24.7],
+    "grid_shape": [1624, 3856],
+    "true_pixels": 4108,
+    "false_pixels": 6258036,
+    "license_verified": false,
+    "note": "Rectangular retrieval envelope, NOT Gujarat state boundary"
+  }
+}

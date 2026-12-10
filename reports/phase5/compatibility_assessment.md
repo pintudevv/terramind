@@ -1,6 +1,6 @@
 # Cross-Dataset Compatibility Assessment: MODIS NDVI vs SMAP L4
 
-**Generated:** 2026-12-09T23:42:01.120052
+**Generated:** 2026-12-10T09:33:54.782496
 **Overall Assessment:** PARTIALLY_COMPATIBLE
 
 ## Executive Summary

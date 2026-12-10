@@ -1,6 +1,6 @@
 {
   "inspection_metadata": {
-    "inspection_date": "2026-12-09T23:41:54.124768",
+    "inspection_date": "2026-12-10T09:33:47.242151",
     "phase": "Phase 5",
     "product": "SPL4SMGP",
     "version": "008",
@@ -727,7 +727,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230601T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230601T103000_Vv8010_001.h5",
       "file_size_bytes": 152970330,
-      "inspection_time": "2026-12-09T23:32:44.061880",
+      "inspection_time": "2026-12-10T09:22:32.504115",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -7280,7 +7280,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230602T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230602T103000_Vv8010_001.h5",
       "file_size_bytes": 151825853,
-      "inspection_time": "2026-12-09T23:32:51.235933",
+      "inspection_time": "2026-12-10T09:22:42.477652",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -13833,7 +13833,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230603T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230603T103000_Vv8010_001.h5",
       "file_size_bytes": 152317836,
-      "inspection_time": "2026-12-09T23:32:58.409144",
+      "inspection_time": "2026-12-10T09:22:49.960996",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -20386,7 +20386,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230604T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230604T103000_Vv8010_001.h5",
       "file_size_bytes": 152796234,
-      "inspection_time": "2026-12-09T23:33:04.821826",
+      "inspection_time": "2026-12-10T09:22:58.859864",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -26939,7 +26939,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230605T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230605T103000_Vv8010_001.h5",
       "file_size_bytes": 152851019,
-      "inspection_time": "2026-12-09T23:33:10.914385",
+      "inspection_time": "2026-12-10T09:23:05.394036",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -33492,7 +33492,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230606T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230606T103000_Vv8010_001.h5",
       "file_size_bytes": 152503460,
-      "inspection_time": "2026-12-09T23:33:17.677181",
+      "inspection_time": "2026-12-10T09:23:13.304024",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -40045,7 +40045,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230607T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230607T103000_Vv8010_001.h5",
       "file_size_bytes": 152425119,
-      "inspection_time": "2026-12-09T23:33:24.149964",
+      "inspection_time": "2026-12-10T09:23:25.732030",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -46598,7 +46598,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230608T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230608T103000_Vv8010_001.h5",
       "file_size_bytes": 153068879,
-      "inspection_time": "2026-12-09T23:33:29.302235",
+      "inspection_time": "2026-12-10T09:23:33.306994",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -53151,7 +53151,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230609T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230609T103000_Vv8010_001.h5",
       "file_size_bytes": 152672514,
-      "inspection_time": "2026-12-09T23:33:35.624127",
+      "inspection_time": "2026-12-10T09:23:41.137303",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -59704,7 +59704,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230610T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230610T103000_Vv8010_001.h5",
       "file_size_bytes": 152434213,
-      "inspection_time": "2026-12-09T23:33:39.219085",
+      "inspection_time": "2026-12-10T09:23:48.605485",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -66257,7 +66257,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230611T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230611T103000_Vv8010_001.h5",
       "file_size_bytes": 152521594,
-      "inspection_time": "2026-12-09T23:33:44.574979",
+      "inspection_time": "2026-12-10T09:23:55.396578",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -72810,7 +72810,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230612T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230612T103000_Vv8010_001.h5",
       "file_size_bytes": 153549402,
-      "inspection_time": "2026-12-09T23:33:51.349655",
+      "inspection_time": "2026-12-10T09:24:02.729137",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -79363,7 +79363,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230613T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230613T103000_Vv8010_001.h5",
       "file_size_bytes": 153049707,
-      "inspection_time": "2026-12-09T23:33:56.907883",
+      "inspection_time": "2026-12-10T09:24:09.464249",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -85916,7 +85916,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230614T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230614T103000_Vv8010_001.h5",
       "file_size_bytes": 152976352,
-      "inspection_time": "2026-12-09T23:34:02.320003",
+      "inspection_time": "2026-12-10T09:24:18.150074",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -92469,7 +92469,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230615T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230615T103000_Vv8010_001.h5",
       "file_size_bytes": 153036220,
-      "inspection_time": "2026-12-09T23:34:08.987051",
+      "inspection_time": "2026-12-10T09:24:26.546205",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -99022,7 +99022,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230616T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230616T103000_Vv8010_001.h5",
       "file_size_bytes": 151766398,
-      "inspection_time": "2026-12-09T23:34:16.502422",
+      "inspection_time": "2026-12-10T09:24:33.292127",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -105575,7 +105575,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230617T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230617T103000_Vv8010_001.h5",
       "file_size_bytes": 151634528,
-      "inspection_time": "2026-12-09T23:34:24.367583",
+      "inspection_time": "2026-12-10T09:24:39.473413",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -112128,7 +112128,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230618T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230618T103000_Vv8010_001.h5",
       "file_size_bytes": 153177792,
-      "inspection_time": "2026-12-09T23:34:31.476716",
+      "inspection_time": "2026-12-10T09:24:47.272763",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -118681,7 +118681,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230619T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230619T103000_Vv8010_001.h5",
       "file_size_bytes": 153424271,
-      "inspection_time": "2026-12-09T23:34:38.498492",
+      "inspection_time": "2026-12-10T09:24:54.180941",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -125234,7 +125234,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230620T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230620T103000_Vv8010_001.h5",
       "file_size_bytes": 153380530,
-      "inspection_time": "2026-12-09T23:34:45.819282",
+      "inspection_time": "2026-12-10T09:25:01.105565",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -131787,7 +131787,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230621T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230621T103000_Vv8010_001.h5",
       "file_size_bytes": 152301786,
-      "inspection_time": "2026-12-09T23:34:53.243198",
+      "inspection_time": "2026-12-10T09:25:08.118958",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -138340,7 +138340,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230622T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230622T103000_Vv8010_001.h5",
       "file_size_bytes": 153166243,
-      "inspection_time": "2026-12-09T23:35:00.348476",
+      "inspection_time": "2026-12-10T09:25:15.362005",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -144893,7 +144893,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230623T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230623T103000_Vv8010_001.h5",
       "file_size_bytes": 152285416,
-      "inspection_time": "2026-12-09T23:35:06.881659",
+      "inspection_time": "2026-12-10T09:25:22.375433",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -151446,7 +151446,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230624T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230624T103000_Vv8010_001.h5",
       "file_size_bytes": 153137467,
-      "inspection_time": "2026-12-09T23:35:13.673289",
+      "inspection_time": "2026-12-10T09:25:28.958087",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -157999,7 +157999,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230625T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230625T103000_Vv8010_001.h5",
       "file_size_bytes": 152959768,
-      "inspection_time": "2026-12-09T23:35:19.930927",
+      "inspection_time": "2026-12-10T09:25:35.687350",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -164552,7 +164552,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230626T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230626T103000_Vv8010_001.h5",
       "file_size_bytes": 151978019,
-      "inspection_time": "2026-12-09T23:35:26.871504",
+      "inspection_time": "2026-12-10T09:25:42.114649",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -171105,7 +171105,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230627T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230627T103000_Vv8010_001.h5",
       "file_size_bytes": 153415660,
-      "inspection_time": "2026-12-09T23:35:32.802596",
+      "inspection_time": "2026-12-10T09:25:48.827536",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -177658,7 +177658,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230628T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230628T103000_Vv8010_001.h5",
       "file_size_bytes": 152152492,
-      "inspection_time": "2026-12-09T23:35:38.247250",
+      "inspection_time": "2026-12-10T09:25:56.168752",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -184211,7 +184211,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230629T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230629T103000_Vv8010_001.h5",
       "file_size_bytes": 152453967,
-      "inspection_time": "2026-12-09T23:35:43.382012",
+      "inspection_time": "2026-12-10T09:26:03.462650",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -190764,7 +190764,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230630T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\06\\SMAP_L4_SM_gph_20230630T103000_Vv8010_001.h5",
       "file_size_bytes": 152347491,
-      "inspection_time": "2026-12-09T23:35:48.659065",
+      "inspection_time": "2026-12-10T09:26:10.458789",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -197317,7 +197317,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230701T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230701T103000_Vv8010_001.h5",
       "file_size_bytes": 152559045,
-      "inspection_time": "2026-12-09T23:35:55.451297",
+      "inspection_time": "2026-12-10T09:26:17.528470",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -203870,7 +203870,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230702T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230702T103000_Vv8010_001.h5",
       "file_size_bytes": 153295938,
-      "inspection_time": "2026-12-09T23:36:01.424124",
+      "inspection_time": "2026-12-10T09:26:24.194267",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -210423,7 +210423,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230703T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230703T103000_Vv8010_001.h5",
       "file_size_bytes": 152561832,
-      "inspection_time": "2026-12-09T23:36:06.291669",
+      "inspection_time": "2026-12-10T09:26:31.052101",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -216976,7 +216976,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230704T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230704T103000_Vv8010_001.h5",
       "file_size_bytes": 151964830,
-      "inspection_time": "2026-12-09T23:36:12.450672",
+      "inspection_time": "2026-12-10T09:26:38.597908",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -223529,7 +223529,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230705T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230705T103000_Vv8010_001.h5",
       "file_size_bytes": 152808512,
-      "inspection_time": "2026-12-09T23:36:19.294166",
+      "inspection_time": "2026-12-10T09:26:45.410468",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -230082,7 +230082,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230706T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230706T103000_Vv8010_001.h5",
       "file_size_bytes": 151568024,
-      "inspection_time": "2026-12-09T23:36:26.855687",
+      "inspection_time": "2026-12-10T09:26:52.900062",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -236635,7 +236635,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230707T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230707T103000_Vv8010_001.h5",
       "file_size_bytes": 152379646,
-      "inspection_time": "2026-12-09T23:36:33.379934",
+      "inspection_time": "2026-12-10T09:27:00.350471",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -243188,7 +243188,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230708T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230708T103000_Vv8010_001.h5",
       "file_size_bytes": 152254173,
-      "inspection_time": "2026-12-09T23:36:40.416382",
+      "inspection_time": "2026-12-10T09:27:07.360840",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -249741,7 +249741,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230709T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230709T103000_Vv8010_001.h5",
       "file_size_bytes": 151698737,
-      "inspection_time": "2026-12-09T23:36:47.944910",
+      "inspection_time": "2026-12-10T09:27:14.359556",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -256294,7 +256294,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230710T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230710T103000_Vv8010_001.h5",
       "file_size_bytes": 152970259,
-      "inspection_time": "2026-12-09T23:36:55.384559",
+      "inspection_time": "2026-12-10T09:27:21.350673",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -262847,7 +262847,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230711T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230711T103000_Vv8010_001.h5",
       "file_size_bytes": 151700433,
-      "inspection_time": "2026-12-09T23:37:01.123022",
+      "inspection_time": "2026-12-10T09:27:27.722059",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -269400,7 +269400,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230712T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230712T103000_Vv8010_001.h5",
       "file_size_bytes": 151600057,
-      "inspection_time": "2026-12-09T23:37:06.958534",
+      "inspection_time": "2026-12-10T09:27:34.154809",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -275953,7 +275953,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230713T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230713T103000_Vv8010_001.h5",
       "file_size_bytes": 152810837,
-      "inspection_time": "2026-12-09T23:37:14.219680",
+      "inspection_time": "2026-12-10T09:27:40.687896",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -282506,7 +282506,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230714T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230714T103000_Vv8010_001.h5",
       "file_size_bytes": 151915174,
-      "inspection_time": "2026-12-09T23:37:21.278036",
+      "inspection_time": "2026-12-10T09:27:47.819644",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -289059,7 +289059,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230715T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230715T103000_Vv8010_001.h5",
       "file_size_bytes": 151736879,
-      "inspection_time": "2026-12-09T23:37:28.680281",
+      "inspection_time": "2026-12-10T09:27:54.820676",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -295612,7 +295612,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230716T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230716T103000_Vv8010_001.h5",
       "file_size_bytes": 152529965,
-      "inspection_time": "2026-12-09T23:37:35.650994",
+      "inspection_time": "2026-12-10T09:28:01.870412",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -302165,7 +302165,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230717T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230717T103000_Vv8010_001.h5",
       "file_size_bytes": 151581868,
-      "inspection_time": "2026-12-09T23:37:42.726842",
+      "inspection_time": "2026-12-10T09:28:09.108528",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -308718,7 +308718,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230718T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230718T103000_Vv8010_001.h5",
       "file_size_bytes": 152595267,
-      "inspection_time": "2026-12-09T23:37:50.417721",
+      "inspection_time": "2026-12-10T09:28:27.300922",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -315271,7 +315271,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230719T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230719T103000_Vv8010_001.h5",
       "file_size_bytes": 152077898,
-      "inspection_time": "2026-12-09T23:37:57.703743",
+      "inspection_time": "2026-12-10T09:28:36.147810",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -321824,7 +321824,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230720T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230720T103000_Vv8010_001.h5",
       "file_size_bytes": 152806701,
-      "inspection_time": "2026-12-09T23:38:04.414856",
+      "inspection_time": "2026-12-10T09:28:44.664172",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -328377,7 +328377,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230721T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230721T103000_Vv8010_001.h5",
       "file_size_bytes": 153151697,
-      "inspection_time": "2026-12-09T23:38:10.934877",
+      "inspection_time": "2026-12-10T09:28:53.843577",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -334930,7 +334930,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230722T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230722T103000_Vv8010_001.h5",
       "file_size_bytes": 151895279,
-      "inspection_time": "2026-12-09T23:38:17.824616",
+      "inspection_time": "2026-12-10T09:29:01.297953",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -341483,7 +341483,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230723T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230723T103000_Vv8010_001.h5",
       "file_size_bytes": 151701402,
-      "inspection_time": "2026-12-09T23:38:24.748587",
+      "inspection_time": "2026-12-10T09:29:08.292038",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -348036,7 +348036,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230724T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230724T103000_Vv8010_001.h5",
       "file_size_bytes": 151982776,
-      "inspection_time": "2026-12-09T23:38:31.149772",
+      "inspection_time": "2026-12-10T09:29:17.453443",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -354589,7 +354589,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230725T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230725T103000_Vv8010_001.h5",
       "file_size_bytes": 152100764,
-      "inspection_time": "2026-12-09T23:38:37.065171",
+      "inspection_time": "2026-12-10T09:29:24.910494",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -361142,7 +361142,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230726T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230726T103000_Vv8010_001.h5",
       "file_size_bytes": 152167733,
-      "inspection_time": "2026-12-09T23:38:43.839448",
+      "inspection_time": "2026-12-10T09:29:32.127119",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -367695,7 +367695,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230727T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230727T103000_Vv8010_001.h5",
       "file_size_bytes": 153068329,
-      "inspection_time": "2026-12-09T23:38:50.824952",
+      "inspection_time": "2026-12-10T09:29:39.712956",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -374248,7 +374248,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230728T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230728T103000_Vv8010_001.h5",
       "file_size_bytes": 152084881,
-      "inspection_time": "2026-12-09T23:38:56.476112",
+      "inspection_time": "2026-12-10T09:29:46.666732",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -380801,7 +380801,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230729T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230729T103000_Vv8010_001.h5",
       "file_size_bytes": 152891608,
-      "inspection_time": "2026-12-09T23:39:02.335673",
+      "inspection_time": "2026-12-10T09:29:53.956875",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -387354,7 +387354,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230730T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230730T103000_Vv8010_001.h5",
       "file_size_bytes": 152966324,
-      "inspection_time": "2026-12-09T23:39:07.454794",
+      "inspection_time": "2026-12-10T09:30:02.656900",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -393907,7 +393907,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230731T103000_Vv8010_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\07\\SMAP_L4_SM_gph_20230731T103000_Vv8010_001.h5",
       "file_size_bytes": 152185213,
-      "inspection_time": "2026-12-09T23:39:13.162806",
+      "inspection_time": "2026-12-10T09:30:09.482795",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -400460,7 +400460,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230801T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230801T103000_Vv8012_001.h5",
       "file_size_bytes": 153024169,
-      "inspection_time": "2026-12-09T23:39:18.784324",
+      "inspection_time": "2026-12-10T09:30:16.608379",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -407013,7 +407013,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230802T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230802T103000_Vv8012_001.h5",
       "file_size_bytes": 153166815,
-      "inspection_time": "2026-12-09T23:39:26.169910",
+      "inspection_time": "2026-12-10T09:30:27.157192",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -413566,7 +413566,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230803T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230803T103000_Vv8012_001.h5",
       "file_size_bytes": 151816800,
-      "inspection_time": "2026-12-09T23:39:32.925883",
+      "inspection_time": "2026-12-10T09:30:36.338498",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -420119,7 +420119,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230804T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230804T103000_Vv8012_001.h5",
       "file_size_bytes": 152103101,
-      "inspection_time": "2026-12-09T23:39:38.026857",
+      "inspection_time": "2026-12-10T09:30:43.415877",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -426672,7 +426672,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230805T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230805T103000_Vv8012_001.h5",
       "file_size_bytes": 151535253,
-      "inspection_time": "2026-12-09T23:39:43.332003",
+      "inspection_time": "2026-12-10T09:30:52.151842",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -433225,7 +433225,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230806T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230806T103000_Vv8012_001.h5",
       "file_size_bytes": 151605409,
-      "inspection_time": "2026-12-09T23:39:48.739201",
+      "inspection_time": "2026-12-10T09:30:59.447325",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -439778,7 +439778,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230807T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230807T103000_Vv8012_001.h5",
       "file_size_bytes": 151945065,
-      "inspection_time": "2026-12-09T23:39:54.080701",
+      "inspection_time": "2026-12-10T09:31:06.914757",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -446331,7 +446331,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230808T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230808T103000_Vv8012_001.h5",
       "file_size_bytes": 152909976,
-      "inspection_time": "2026-12-09T23:39:59.223204",
+      "inspection_time": "2026-12-10T09:31:13.799673",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -452884,7 +452884,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230809T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230809T103000_Vv8012_001.h5",
       "file_size_bytes": 153133477,
-      "inspection_time": "2026-12-09T23:40:03.996783",
+      "inspection_time": "2026-12-10T09:31:20.004472",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -459437,7 +459437,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230810T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230810T103000_Vv8012_001.h5",
       "file_size_bytes": 152226698,
-      "inspection_time": "2026-12-09T23:40:08.839777",
+      "inspection_time": "2026-12-10T09:31:26.495473",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -465990,7 +465990,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230811T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230811T103000_Vv8012_001.h5",
       "file_size_bytes": 152553366,
-      "inspection_time": "2026-12-09T23:40:13.753287",
+      "inspection_time": "2026-12-10T09:31:32.937881",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -472543,7 +472543,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230812T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230812T103000_Vv8012_001.h5",
       "file_size_bytes": 152338348,
-      "inspection_time": "2026-12-09T23:40:18.742989",
+      "inspection_time": "2026-12-10T09:31:39.485889",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -479096,7 +479096,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230813T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230813T103000_Vv8012_001.h5",
       "file_size_bytes": 152577299,
-      "inspection_time": "2026-12-09T23:40:23.582786",
+      "inspection_time": "2026-12-10T09:31:45.692254",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -485649,7 +485649,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230814T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230814T103000_Vv8012_001.h5",
       "file_size_bytes": 152692056,
-      "inspection_time": "2026-12-09T23:40:28.274625",
+      "inspection_time": "2026-12-10T09:31:52.118548",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -492202,7 +492202,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230815T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230815T103000_Vv8012_001.h5",
       "file_size_bytes": 152134608,
-      "inspection_time": "2026-12-09T23:40:32.821961",
+      "inspection_time": "2026-12-10T09:31:58.480526",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -498755,7 +498755,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230816T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230816T103000_Vv8012_001.h5",
       "file_size_bytes": 152497163,
-      "inspection_time": "2026-12-09T23:40:37.974057",
+      "inspection_time": "2026-12-10T09:32:05.118242",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -505308,7 +505308,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230817T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230817T103000_Vv8012_001.h5",
       "file_size_bytes": 151326703,
-      "inspection_time": "2026-12-09T23:40:42.730850",
+      "inspection_time": "2026-12-10T09:32:11.628047",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -511861,7 +511861,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230818T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230818T103000_Vv8012_001.h5",
       "file_size_bytes": 152335283,
-      "inspection_time": "2026-12-09T23:40:47.571972",
+      "inspection_time": "2026-12-10T09:32:18.960478",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -518414,7 +518414,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230819T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230819T103000_Vv8012_001.h5",
       "file_size_bytes": 151111165,
-      "inspection_time": "2026-12-09T23:40:52.450928",
+      "inspection_time": "2026-12-10T09:32:25.478665",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -524967,7 +524967,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230820T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230820T103000_Vv8012_001.h5",
       "file_size_bytes": 151616782,
-      "inspection_time": "2026-12-09T23:40:57.290123",
+      "inspection_time": "2026-12-10T09:32:31.906068",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -531520,7 +531520,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230821T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230821T103000_Vv8012_001.h5",
       "file_size_bytes": 151376640,
-      "inspection_time": "2026-12-09T23:41:01.918722",
+      "inspection_time": "2026-12-10T09:32:38.173360",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -538073,7 +538073,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230822T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230822T103000_Vv8012_001.h5",
       "file_size_bytes": 151147966,
-      "inspection_time": "2026-12-09T23:41:07.856629",
+      "inspection_time": "2026-12-10T09:32:44.900650",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -544626,7 +544626,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230823T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230823T103000_Vv8012_001.h5",
       "file_size_bytes": 151720885,
-      "inspection_time": "2026-12-09T23:41:13.454156",
+      "inspection_time": "2026-12-10T09:32:51.429357",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -551179,7 +551179,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230824T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230824T103000_Vv8012_001.h5",
       "file_size_bytes": 151697834,
-      "inspection_time": "2026-12-09T23:41:18.924213",
+      "inspection_time": "2026-12-10T09:32:58.364157",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -557732,7 +557732,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230825T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230825T103000_Vv8012_001.h5",
       "file_size_bytes": 151832892,
-      "inspection_time": "2026-12-09T23:41:24.434638",
+      "inspection_time": "2026-12-10T09:33:05.402348",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -564285,7 +564285,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230826T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230826T103000_Vv8012_001.h5",
       "file_size_bytes": 153447961,
-      "inspection_time": "2026-12-09T23:41:29.330234",
+      "inspection_time": "2026-12-10T09:33:12.649994",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -570838,7 +570838,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230827T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230827T103000_Vv8012_001.h5",
       "file_size_bytes": 152109335,
-      "inspection_time": "2026-12-09T23:41:33.924192",
+      "inspection_time": "2026-12-10T09:33:19.324908",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -577391,7 +577391,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230828T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230828T103000_Vv8012_001.h5",
       "file_size_bytes": 152190900,
-      "inspection_time": "2026-12-09T23:41:38.713968",
+      "inspection_time": "2026-12-10T09:33:26.826731",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -583944,7 +583944,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230829T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230829T103000_Vv8012_001.h5",
       "file_size_bytes": 152405836,
-      "inspection_time": "2026-12-09T23:41:43.604797",
+      "inspection_time": "2026-12-10T09:33:33.865623",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -590497,7 +590497,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230830T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230830T103000_Vv8012_001.h5",
       "file_size_bytes": 152210939,
-      "inspection_time": "2026-12-09T23:41:48.593592",
+      "inspection_time": "2026-12-10T09:33:40.541677",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",
@@ -597050,7 +597050,7 @@
       "granule_id": "SMAP_L4_SM_gph_20230831T103000_Vv8012_001.h5",
       "file_path": "data\\raw\\smap\\SPL4SMGP\\2023\\08\\SMAP_L4_SM_gph_20230831T103000_Vv8012_001.h5",
       "file_size_bytes": 151288675,
-      "inspection_time": "2026-12-09T23:41:54.100583",
+      "inspection_time": "2026-12-10T09:33:47.220245",
       "grid": {
         "projection": "lambert_cylindrical_equal_area",
         "crs_wkt": "PROJCS[\"EASE-Grid 2.0 Global\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433]],PROJECTION[\"Lambert_Cylindrical_Equal_Area\"],PARAMETER[\"latitude_of_origin\",30.0],PARAMETER[\"central_meridian\",0.0],PARAMETER[\"false_easting\",0.0],PARAMETER[\"false_northing\",0.0],UNIT[\"metre\",1]]",

@@ -81,7 +81,7 @@ def sample_modis_ndvi() -> Path:
 
 @pytest.fixture
 def sample_modis_qa() -> Path:
-    """Create a sample MODIS QA GeoTIFF for testing."""
+    """Create a sample MODIS QA GeoTIFF for testing with corrected bit positions per MOD13 Collection 6.1."""
     with tempfile.NamedTemporaryFile(
         suffix="_VI_Quality_20230610T000000_aid0001.tif", delete=False
     ) as tmp:
@@ -97,14 +97,14 @@ def sample_modis_qa() -> Path:
         'PARAMETER["false_northing",0],UNIT["metre",1]]'
     )
 
-    # Generate QA values with known bit patterns
+    # Generate QA values with known bit patterns per MOD13 Collection 6.1 spec
     data = np.zeros((height, width), dtype=np.uint16)
     # Good quality: modland=0, usefulness=0, aerosol=0, cloud=0, etc.
     data[:] = 0b0000000000000000  # All good
-    # Some with clouds (bit 7 = adjacent_cloud)
-    data[10:20, 10:20] = 1 << 7  # 128 = adjacent_cloud=1
-    # Some with high aerosol (bit 6 = aerosol_quantity)
-    data[30:40, 30:40] = 1 << 6  # 64 = aerosol=1
+    # Some with clouds (bit 8 = adjacent_cloud)
+    data[10:20, 10:20] = 1 << 8  # 256 = adjacent_cloud=1
+    # Some with high aerosol (bits 6-7 = aerosol_quantity=3 = very_high)
+    data[30:40, 30:40] = 3 << 6  # 192 = aerosol_quantity=3 (very_high)
     # Some fill
     data[0, 0] = QA_FILL_VALUE
     data[5, 5] = QA_FILL_VALUE
@@ -192,15 +192,13 @@ def test_decode_qa_bits() -> None:
     qa_array = np.array(
         [
             0,  # All good
-            1 << 7,  # adjacent_cloud=1 (bit 7)
-            1 << 6,  # aerosol=1 (bit 6)
-            1 << 8,  # atmosphere_brdf=1 (bit 8)
-            1 << 9,  # mixed_clouds=1 (bit 9)
-            (1 << 10) | (1 << 11),  # land_water_mask=3 (bits 10-11)
-            1 << 12,  # possible_snow_ice=1 (bit 12)
-            1 << 13,  # possible_shadow=1 (bit 13)
-            1 << 14,  # cirrus=1 (bit 14)
-            1 << 15,  # internal_cloud=1 (bit 15)
+            1 << 8,  # adjacent_cloud=1 (bit 8)
+            3 << 6,  # aerosol_quantity=3 (very_high, bits 6-7)
+            1 << 9,  # atmosphere_brdf=1 (bit 9)
+            1 << 10,  # mixed_clouds=1 (bit 10)
+            (1 << 11) | (1 << 12) | (1 << 13),  # land_water_mask=7 (bits 11-13)
+            1 << 14,  # possible_snow_ice=1 (bit 14)
+            1 << 15,  # possible_shadow=1 (bit 15)
         ],
         dtype=np.uint16,
     )
@@ -217,19 +215,15 @@ def test_decode_qa_bits() -> None:
     assert "land_water_mask" in decoded
     assert "possible_snow_ice" in decoded
     assert "possible_shadow" in decoded
-    assert "cirrus_detected" in decoded
-    assert "internal_cloud_algo" in decoded
 
     # Verify specific values (index matches array position)
-    assert decoded["adjacent_cloud"][1] == 1  # Second pixel has cloud (bit 7)
-    assert decoded["aerosol_quantity"][2] == 1  # Third pixel has high aerosol (bit 6)
+    assert decoded["adjacent_cloud"][1] == 1  # Second pixel has adjacent_cloud=1 (bit 8)
+    assert decoded["aerosol_quantity"][2] == 3  # Third pixel has aerosol_quantity=3 (bits 6-7)
     assert decoded["atmosphere_brdf"][3] == 1
     assert decoded["mixed_clouds"][4] == 1
-    assert decoded["land_water_mask"][5] == 3  # bits 10-11 = 0b11 = 3
+    assert decoded["land_water_mask"][5] == 7  # bits 11-13 = 0b111 = 7
     assert decoded["possible_snow_ice"][6] == 1
     assert decoded["possible_shadow"][7] == 1
-    assert decoded["cirrus_detected"][8] == 1
-    assert decoded["internal_cloud_algo"][9] == 1
 
 
 def test_compute_qa_stats(sample_modis_qa: Path) -> None:
@@ -243,11 +237,11 @@ def test_compute_qa_stats(sample_modis_qa: Path) -> None:
 
     # Check modland_qa: all valid pixels should be 0 (produced_good_quality)
     assert stats.modland_qa_counts.get("produced_good_quality", 0) == 9998
-    # Check adjacent_cloud: 100 pixels with cloud
+    # Check adjacent_cloud: 100 pixels with cloud (bit 8)
     assert stats.adjacent_cloud_counts.get("yes", 0) == 100
     assert stats.adjacent_cloud_counts.get("no", 0) == 9898
-    # Check aerosol: 100 pixels with high aerosol
-    assert stats.aerosol_quantity_counts.get("high", 0) == 100
+    # Check aerosol: 100 pixels with very_high aerosol (bits 6-7 = 3)
+    assert stats.aerosol_quantity_counts.get("very_high", 0) == 100
     assert stats.aerosol_quantity_counts.get("low", 0) == 9898
 
 
@@ -307,7 +301,7 @@ def test_inspect_composite_mismatch(sample_modis_ndvi: Path) -> None:
 
 
 def test_qa_bit_definitions_completeness() -> None:
-    """Verify all expected QA bit fields are defined."""
+    """Verify all expected QA bit fields are defined per MOD13 Collection 6.1 spec."""
     expected_fields = {
         "modland_qa",
         "vi_usefulness",
@@ -318,12 +312,10 @@ def test_qa_bit_definitions_completeness() -> None:
         "land_water_mask",
         "possible_snow_ice",
         "possible_shadow",
-        "cirrus_detected",
-        "internal_cloud_algo",
     }
     assert set(QA_BIT_DEFINITIONS.keys()) == expected_fields
 
-    # Verify bit ranges don't overlap and cover 0-15
+    # Verify bit ranges don't overlap and cover 0-15 per official spec
     used_bits = set()
     for _field, defn in QA_BIT_DEFINITIONS.items():
         start, end = defn["bits"]
@@ -331,6 +323,22 @@ def test_qa_bit_definitions_completeness() -> None:
             assert b not in used_bits, f"Bit {b} used by multiple fields"
             used_bits.add(b)
     assert used_bits == set(range(16)), f"Bits {set(range(16)) - used_bits} not covered"
+
+    # Verify specific bit assignments per MOD13 Collection 6.1 User Guide
+    assert QA_BIT_DEFINITIONS["modland_qa"]["bits"] == (0, 1)
+    assert QA_BIT_DEFINITIONS["vi_usefulness"]["bits"] == (2, 5)
+    assert QA_BIT_DEFINITIONS["aerosol_quantity"]["bits"] == (6, 7)
+    assert QA_BIT_DEFINITIONS["adjacent_cloud"]["bits"] == (8, 8)
+    assert QA_BIT_DEFINITIONS["atmosphere_brdf"]["bits"] == (9, 9)
+    assert QA_BIT_DEFINITIONS["mixed_clouds"]["bits"] == (10, 10)
+    assert QA_BIT_DEFINITIONS["land_water_mask"]["bits"] == (11, 13)
+    assert QA_BIT_DEFINITIONS["possible_snow_ice"]["bits"] == (14, 14)
+    assert QA_BIT_DEFINITIONS["possible_shadow"]["bits"] == (15, 15)
+
+    # Verify aerosol_quantity has 4 values (2 bits)
+    assert len(QA_BIT_DEFINITIONS["aerosol_quantity"]["values"]) == 4
+    # Verify land_water_mask has 8 values (3 bits)
+    assert len(QA_BIT_DEFINITIONS["land_water_mask"]["values"]) == 8
 
 
 def test_serialization() -> None:
@@ -402,8 +410,6 @@ def test_serialization() -> None:
         land_water_mask_counts={"land_no_desert": 9900},
         possible_snow_ice_counts={"no": 9900},
         possible_shadow_counts={"no": 9900},
-        cirrus_detected_counts={"no": 9900},
-        internal_cloud_algo_counts={"no": 9900},
     )
     d = qs.to_dict()
     assert d["composite_date"] == "2023-06-10"

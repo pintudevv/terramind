@@ -1,0 +1,124 @@
+{
+  "validation_date": "2026-12-10",
+  "phase": "6.1",
+  "summary": {
+    "total_zarr_directories": 279,
+    "successfully_reopened": 279,
+    "failed_to_open": 0,
+    "total_disk_mb": 2083.5
+  },
+  "by_component": {
+    "target_grid": {
+      "expected": 1,
+      "actual": 1,
+      "reopened": 1,
+      "files": ["data/processed/phase6/target_grid.json"]
+    },
+    "modis": {
+      "expected": 3,
+      "actual": 3,
+      "reopened": 3,
+      "failed": 0,
+      "composites": [
+        {
+          "date": "2023-05-25",
+          "zarr_path": "data/processed/phase6/modis/ndvi_2023-05-25/data.zarr",
+          "variables": 7,
+          "dims": {"y": 1624, "x": 3856},
+          "valid_pixels": 2095,
+          "status": "OK"
+        },
+        {
+          "date": "2023-06-10",
+          "zarr_path": "data/processed/phase6/modis/ndvi_2023-06-10/data.zarr",
+          "variables": 7,
+          "dims": {"y": 1624, "x": 3856},
+          "valid_pixels": 1125,
+          "status": "OK"
+        },
+        {
+          "date": "2023-06-26",
+          "zarr_path": "data/processed/phase6/modis/ndvi_2023-06-26/data.zarr",
+          "variables": 7,
+          "dims": {"y": 1624, "x": 3856},
+          "valid_pixels": 23,
+          "status": "OK"
+        }
+      ]
+    },
+    "smap": {
+      "expected_granules": 92,
+      "actual_granules": 92,
+      "variables_written": 3,
+      "variables_missing": 3,
+      "by_variable": {
+        "sm_surface": {
+          "granules": 92,
+          "reopened": 92,
+          "sample_first": {
+            "date": "20230601",
+            "valid_pixels": 1684725,
+            "total_pixels": 6262144,
+            "valid_fraction": 0.2690,
+            "mean": 0.2043
+          },
+          "sample_last": {
+            "date": "20230831",
+            "valid_pixels": 1684725,
+            "total_pixels": 6262144,
+            "valid_fraction": 0.2690,
+            "mean": 0.1895
+          }
+        },
+        "sm_rootzone": {
+          "granules": 92,
+          "reopened": 92,
+          "sample_first": {
+            "date": "20230601",
+            "valid_pixels": 1684725,
+            "mean": 0.2402
+          },
+          "sample_last": {
+            "date": "20230831",
+            "mean": 0.2269
+          }
+        },
+        "sm_profile": {
+          "granules": 92,
+          "reopened": 92,
+          "sample_first": {
+            "date": "20230601",
+            "mean": 0.2554
+          },
+          "sample_last": {
+            "date": "20230831",
+            "mean": 0.2419
+          }
+        }
+      },
+      "missing_variables": [
+        "sm_surface_wetness",
+        "sm_rootzone_wetness",
+        "sm_profile_wetness"
+      ],
+      "note": "Wetness variables extracted in smap.py but not written in output.py"
+    },
+    "temporal_alignment": {
+      "file": "data/processed/phase6/temporal_alignment.json",
+      "reopened": true,
+      "modis_composites": 3,
+      "smap_observations": 92,
+      "overlaps_computed": 3
+    },
+    "boundary": {
+      "npz_file": "data/processed/phase6/boundary/boundary_mask.npz",
+      "json_file": "data/processed/phase6/boundary/boundary_mask.json",
+      "reopened": true,
+      "mask_shape": [1624, 3856],
+      "true_pixels": 4108,
+      "false_pixels": 6258036,
+      "geometry_type": "bbox",
+      "licence_verified": false
+    }
+  }
+}

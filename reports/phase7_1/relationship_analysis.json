@@ -1,0 +1,134 @@
+{
+  "2023-05-25": {
+    "sm_surface": {
+      "ndvi_mean": 0.2741621434688568,
+      "smap_surface_mean": 0.20284481346607208,
+      "smap_rootzone_mean": 0.23931507766246796,
+      "n_smap_days": 9,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_rootzone": {
+      "ndvi_mean": 0.2741621434688568,
+      "smap_surface_mean": 0.20284481346607208,
+      "smap_rootzone_mean": 0.23931507766246796,
+      "n_smap_days": 9,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_profile": {
+      "ndvi_mean": 0.2741621434688568,
+      "smap_surface_mean": 0.20284481346607208,
+      "smap_rootzone_mean": 0.23931507766246796,
+      "n_smap_days": 9,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_surface_wetness": {
+      "ndvi_mean": 0.2741621434688568,
+      "smap_surface_mean": 0.20284481346607208,
+      "smap_rootzone_mean": 0.23931507766246796,
+      "n_smap_days": 9,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_rootzone_wetness": {
+      "ndvi_mean": 0.2741621434688568,
+      "smap_surface_mean": 0.20284481346607208,
+      "smap_rootzone_mean": 0.23931507766246796,
+      "n_smap_days": 9,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_profile_wetness": {
+      "ndvi_mean": 0.2741621434688568,
+      "smap_surface_mean": 0.20284481346607208,
+      "smap_rootzone_mean": 0.23931507766246796,
+      "n_smap_days": 9,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    }
+  },
+  "2023-06-10": {
+    "sm_surface": {
+      "ndvi_mean": 0.2679083049297333,
+      "smap_surface_mean": 0.19995638728141785,
+      "smap_rootzone_mean": 0.2370864301919937,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_rootzone": {
+      "ndvi_mean": 0.2679083049297333,
+      "smap_surface_mean": 0.19995638728141785,
+      "smap_rootzone_mean": 0.2370864301919937,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_profile": {
+      "ndvi_mean": 0.2679083049297333,
+      "smap_surface_mean": 0.19995638728141785,
+      "smap_rootzone_mean": 0.2370864301919937,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_surface_wetness": {
+      "ndvi_mean": 0.2679083049297333,
+      "smap_surface_mean": 0.19995638728141785,
+      "smap_rootzone_mean": 0.2370864301919937,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_rootzone_wetness": {
+      "ndvi_mean": 0.2679083049297333,
+      "smap_surface_mean": 0.19995638728141785,
+      "smap_rootzone_mean": 0.2370864301919937,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_profile_wetness": {
+      "ndvi_mean": 0.2679083049297333,
+      "smap_surface_mean": 0.19995638728141785,
+      "smap_rootzone_mean": 0.2370864301919937,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    }
+  },
+  "2023-06-26": {
+    "sm_surface": {
+      "ndvi_mean": 0.18258237838745117,
+      "smap_surface_mean": 0.20027998089790344,
+      "smap_rootzone_mean": 0.2355470061302185,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_rootzone": {
+      "ndvi_mean": 0.18258237838745117,
+      "smap_surface_mean": 0.20027998089790344,
+      "smap_rootzone_mean": 0.2355470061302185,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_profile": {
+      "ndvi_mean": 0.18258237838745117,
+      "smap_surface_mean": 0.20027998089790344,
+      "smap_rootzone_mean": 0.2355470061302185,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_surface_wetness": {
+      "ndvi_mean": 0.18258237838745117,
+      "smap_surface_mean": 0.20027998089790344,
+      "smap_rootzone_mean": 0.2355470061302185,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_rootzone_wetness": {
+      "ndvi_mean": 0.18258237838745117,
+      "smap_surface_mean": 0.20027998089790344,
+      "smap_rootzone_mean": 0.2355470061302185,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    },
+    "sm_profile_wetness": {
+      "ndvi_mean": 0.18258237838745117,
+      "smap_surface_mean": 0.20027998089790344,
+      "smap_rootzone_mean": 0.2355470061302185,
+      "n_smap_days": 16,
+      "note": "Aggregate-level comparison only; no pixel-wise correlation"
+    }
+  }
+}

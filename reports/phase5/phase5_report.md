@@ -1,7 +1,7 @@
 # TerraMind AI - Phase 5 Report: Dataset Inspection & Quality Control
 
-**Generated:** 2026-12-09T23:42:02.034871
-**Phase 5 Inspection Date:** 2026-12-09T23:42:01.125606
+**Generated:** 2026-12-10T09:33:56.006847
+**Phase 5 Inspection Date:** 2026-12-10T09:33:54.791679
 
 ## 1. Overview
 
@@ -87,15 +87,13 @@ Both datasets cover a rectangular search envelope around Gujarat, India (68.1°E
 |-------|-------------|------------|
 | modland_qa | Modland Qa | produced_good_quality=6408926, not_produced_other=4645204, not_produced_cloud=4402408 |
 | vi_usefulness | Vi Usefulness | good_quality=5364492, poor_quality=2474264, ok_quality=2261920 |
-| aerosol_quantity | Aerosol Quantity | high=12478276, low=5504085 |
-| adjacent_cloud | Adjacent Cloud | no=9813764, yes=8168597 |
-| atmosphere_brdf | Atmosphere Brdf | no_correction=11141426, correction_applied=6840935 |
-| mixed_clouds | Mixed Clouds | no=13418085, yes=4564276 |
-| land_water_mask | Land Water Mask | inland_water=11190563, land_no_desert=4664186, sea_water=1273952 |
-| possible_snow_ice | Possible Snow Ice | no=16794439, yes=1187922 |
-| possible_shadow | Possible Shadow | no=17840658, yes=141703 |
-| cirrus_detected | Cirrus Detected | no=13418085, yes=4564276 |
-| internal_cloud_algo | Internal Cloud Algo | no=12639800, yes=5342561 |
+| aerosol_quantity | Aerosol Quantity | medium=6581986, very_high=5896290, low=3231778 |
+| adjacent_cloud | Adjacent Cloud | no=11141426, yes=6840935 |
+| atmosphere_brdf | Atmosphere Brdf | no_correction=13418085, correction_applied=4564276 |
+| mixed_clouds | Mixed Clouds | no=12044223, yes=5938138 |
+| land_water_mask | Land Water Mask | land_no_desert=12371247, land_desert=4423192, inland_water=952951 |
+| possible_snow_ice | Possible Snow Ice | no=13418085, yes=4564276 |
+| possible_shadow | Possible Shadow | no=12639800, yes=5342561 |
 
 ### Common Issues (MODIS)
 

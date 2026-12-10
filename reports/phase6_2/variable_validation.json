@@ -1,0 +1,185 @@
+{
+  "validation_date": "2026-12-10",
+  "phase": "6.2",
+  "objective": "Complete inventory and validation of all MODIS and SMAP variables in Phase 6.2 outputs",
+  "modis_variables": {
+    "per_composite": 7,
+    "total_composites": 3,
+    "total_data_arrays": 21,
+    "variables": [
+      {
+        "name": "mean_ndvi",
+        "type": "float32",
+        "units": "NDVI",
+        "description": "Mean NDVI per target cell from multi-pixel aggregation",
+        "source": "aggregated_from_250m_MODIS_pixels",
+        "computed": true
+      },
+      {
+        "name": "median_ndvi",
+        "type": "float32",
+        "units": "NDVI",
+        "description": "Median NDVI per target cell - placeholder (NaN)",
+        "source": "not_computed",
+        "computed": false,
+        "note": "Set to NaN; documented as placeholder. Can be computed on-demand from raw data."
+      },
+      {
+        "name": "std_ndvi",
+        "type": "float32",
+        "units": "NDVI",
+        "description": "Std dev NDVI per target cell - placeholder (NaN)",
+        "source": "not_computed",
+        "computed": false,
+        "note": "Set to NaN; documented as placeholder. Can be computed on-demand from raw data."
+      },
+      {
+        "name": "valid_count",
+        "type": "int32",
+        "units": "count",
+        "description": "Number of valid MODIS pixels contributing per target cell",
+        "source": "aggregated_from_250m_MODIS_pixels",
+        "computed": true
+      },
+      {
+        "name": "qa_filtered_count",
+        "type": "int32",
+        "units": "count",
+        "description": "Number of QA-filtered MODIS pixels per target cell",
+        "source": "aggregated_from_250m_QA_pixels",
+        "computed": true
+      },
+      {
+        "name": "qa_filtered_percentage",
+        "type": "float32",
+        "units": "percent",
+        "description": "QA-filtered pixel percentage per target cell",
+        "source": "computed_from_valid_and_qa_counts",
+        "computed": true,
+        "formula": "qa_filtered_count / (valid_count + qa_filtered_count) * 100"
+      },
+      {
+        "name": "spatial_coverage_percentage",
+        "type": "float32",
+        "units": "percent",
+        "description": "Spatial coverage percentage of target cell by valid MODIS observations",
+        "source": "computed_from_valid_pixel_area",
+        "computed": true,
+        "formula": "valid_count * 62500 / (9008^2) * 100"
+      }
+    ],
+    "aggregation_method": "multi_pixel_area_weighted",
+    "source_resolution_m": 250,
+    "target_resolution_m": 9008,
+    "qa_filtering_stage": "native_250m_before_aggregation",
+    "qa_policy": "MOD13 Collection 6.1 corrected per Phase 5.1 audit"
+  },
+  "smap_variables": {
+    "per_granule": 6,
+    "total_granules": 92,
+    "total_zarr_files": 552,
+    "variables": [
+      {
+        "name": "sm_surface",
+        "category": "soil_moisture",
+        "hdf5_path": "Geophysical_Data/sm_surface",
+        "description": "Surface soil moisture (0-5 cm)",
+        "units": "m3/m3",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 0.9},
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_rootzone",
+        "category": "soil_moisture",
+        "hdf5_path": "Geophysical_Data/sm_rootzone",
+        "description": "Root-zone soil moisture (0-100 cm)",
+        "units": "m3/m3",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 0.9},
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_profile",
+        "category": "soil_moisture",
+        "hdf5_path": "Geophysical_Data/sm_profile",
+        "description": "Total profile soil moisture",
+        "units": "m3/m3",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 0.9},
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_surface_wetness",
+        "category": "wetness",
+        "hdf5_path": "Geophysical_Data/sm_surface_wetness",
+        "description": "Surface wetness index",
+        "units": "dimensionless",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 1.0},
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH",
+        "note": "NEW in Phase 6.2 - was extracted but not saved in Phase 6.1"
+      },
+      {
+        "name": "sm_rootzone_wetness",
+        "category": "wetness",
+        "hdf5_path": "Geophysical_Data/sm_rootzone_wetness",
+        "description": "Root-zone wetness index",
+        "units": "dimensionless",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 1.0},
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH",
+        "note": "NEW in Phase 6.2 - was extracted but not saved in Phase 6.1"
+      },
+      {
+        "name": "sm_profile_wetness",
+        "category": "wetness",
+        "hdf5_path": "Geophysical_Data/sm_profile_wetness",
+        "description": "Profile wetness index",
+        "units": "dimensionless",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 1.0},
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH",
+        "note": "NEW in Phase 6.2 - was extracted but not saved in Phase 6.1"
+      }
+    ],
+    "scientific_interpretation": {
+      "nature": "Model-assimilation product (GEOS-5 + EnKF)",
+      "not_direct_measurement": true,
+      "per_pixel_qa": false,
+      "quality_at": "dataset level (Metadata/DataQuality)",
+      "ist_window": "14:30-17:30 IST (09:00-12:00 UTC)"
+    }
+  },
+  "temporal_variables": {
+    "modis_composites": 3,
+    "smap_granules": 92,
+    "temporal_overlaps": 3,
+    "average_coverage_fraction": 0.854
+  },
+  "boundary_variables": {
+    "type": "provisional_bbox",
+    "bbox": [68.1, 20.1, 74.5, 24.7],
+    "mask_shape": [1624, 3856],
+    "true_pixels": 4108,
+    "license_verified": false
+  }
+}

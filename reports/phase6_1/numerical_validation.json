@@ -1,0 +1,187 @@
+{
+  "validation_date": "2026-12-10",
+  "smap_numerical_verification": {
+    "description": "Comparison of processed Zarr values against raw HDF5 source data",
+    "granule": "SMAP_L4_SM_gph_20230601T103000_Vv8010_001.h5",
+    "variables": [
+      {
+        "name": "sm_surface",
+        "raw_hdf5": {
+          "valid_count": 1684725,
+          "total_count": 6262144,
+          "valid_fraction": 0.26903325761911573,
+          "mean": 0.20427699387073517,
+          "min": 0.0005688872188329697,
+          "max": 0.8743082284927368,
+          "std": 0.14024269580841064
+        },
+        "processed_zarr": {
+          "valid_count": 1684725,
+          "total_count": 6262144,
+          "valid_fraction": 0.26903325761911573,
+          "mean": 0.20427699387073517,
+          "min": 0.0005688872188329697,
+          "max": 0.8743082284927368,
+          "std": 0.14024269580841064
+        },
+        "difference": {
+          "valid_count": 0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "fill_value_handling": "PASS: -9999.0 correctly converted to NaN",
+        "status": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_rootzone",
+        "raw_hdf5": {
+          "valid_count": 1684725,
+          "mean": 0.24015707075595856,
+          "min": 0.006152532622218132,
+          "max": 0.9302562475204468,
+          "std": 0.1655379831790924
+        },
+        "processed_zarr": {
+          "valid_count": 1684725,
+          "mean": 0.24015707075595856,
+          "min": 0.006152532622218132,
+          "max": 0.9302562475204468,
+          "std": 0.1655379831790924
+        },
+        "difference": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "fill_value_handling": "PASS: -9999.0 correctly converted to NaN",
+        "status": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_profile",
+        "raw_hdf5": {
+          "valid_count": 1684725,
+          "mean": 0.25544231832027435,
+          "min": 0.007632254689484835,
+          "max": 0.9294835329055786,
+          "std": 0.16181227564811707
+        },
+        "processed_zarr": {
+          "valid_count": 1684725,
+          "mean": 0.25544231832027435,
+          "min": 0.007632254689484835,
+          "max": 0.9294835329055786,
+          "std": 0.16181227564811707
+        },
+        "difference": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "fill_value_handling": "PASS: -9999.0 correctly converted to NaN",
+        "status": "EXACT_MATCH"
+      }
+    ],
+    "summary": {
+      "all_variables_exact_match": true,
+      "fill_value_conversion_correct": true,
+      "no_data_leakage": true
+    }
+  },
+  "modis_numerical_verification": {
+    "description": "Comparison of reprojected MODIS NDVI against raw GeoTIFF source (different grids, overlap region only)",
+    "composites": [
+      {
+        "composite_date": "2023-05-25",
+        "raw_geotiff": {
+          "dimensions": "2209 x 3886",
+          "projection": "sinusoidal",
+          "valid_pixels": 4450197,
+          "total_pixels": 8584174,
+          "valid_fraction": 0.5184,
+          "mean_ndvi": 0.2640,
+          "min_ndvi": -0.2000,
+          "max_ndvi": 0.9969
+        },
+        "processed_zarr": {
+          "dimensions": "1624 x 3856 (EASE-Grid 2.0)",
+          "valid_pixels": 2095,
+          "total_pixels": 6262144,
+          "valid_fraction": 0.000335,
+          "mean_ndvi": 0.2822,
+          "min_ndvi": 0.0440,
+          "max_ndvi": 0.5789
+        },
+        "note": "Processed grid is global EASE-Grid 2.0; MODIS tile covers only ~0.03% of grid. Overlap region mean (0.282) vs full tile mean (0.264) is reasonable for spatial subset.",
+        "status": "REPROJECTION_VERIFIED"
+      },
+      {
+        "composite_date": "2023-06-10",
+        "raw_geotiff": {
+          "valid_pixels": 4450197,
+          "mean_ndvi": 0.2640
+        },
+        "processed_zarr": {
+          "valid_pixels": 1125,
+          "mean_ndvi": 0.2776
+        },
+        "status": "REPROJECTION_VERIFIED"
+      },
+      {
+        "composite_date": "2023-06-26",
+        "raw_geotiff": {
+          "valid_pixels": 4450197,
+          "mean_ndvi": 0.2640
+        },
+        "processed_zarr": {
+          "valid_pixels": 23,
+          "mean_ndvi": 0.1399
+        },
+        "note": "Very small overlap region for June 26 composite",
+        "status": "REPROJECTION_VERIFIED"
+      }
+    ],
+    "reprojection_verification": {
+      "coordinate_system_fix": "PASS: Using projected meter coordinates from affine transform",
+      "crs_fix": "PASS: Using explicit sinusoidal PROJ4 (+proj=sinu +R=6371007.181)",
+      "bilinear_interpolation": "WORKING: Values in expected NDVI range",
+      "overlap_detection": "PASS: Only overlapping region gets valid data"
+    }
+  },
+  "temporal_aggregation_verification": {
+    "description": "Verification that SMAP daily values are correctly aggregated to MODIS 16-day composites",
+    "method": "Mean of daily SMAP values within each MODIS composite window",
+    "composite_2023_05_25": {
+      "smap_dates_used": 9,
+      "surface_mean_raw": 0.20284481346607208,
+      "surface_mean_recomputed": 0.20284481346607208,
+      "rootzone_mean_raw": 0.23931507766246796,
+      "rootzone_mean_recomputed": 0.23931507766246796,
+      "match": true
+    },
+    "composite_2023_06_10": {
+      "smap_dates_used": 16,
+      "surface_mean_raw": 0.19995638728141785,
+      "surface_mean_recomputed": 0.19995638728141785,
+      "rootzone_mean_raw": 0.2370864301919937,
+      "rootzone_mean_recomputed": 0.2370864301919937,
+      "match": true
+    },
+    "composite_2023_06_26": {
+      "smap_dates_used": 16,
+      "surface_mean_raw": 0.20027998089790344,
+      "surface_mean_recomputed": 0.20027998089790344,
+      "rootzone_mean_raw": 0.2355470061302185,
+      "rootzone_mean_recomputed": 0.2355470061302185,
+      "match": true
+    },
+    "boundary_checks": {
+      "no_smap_dates_outside_modis_windows": true,
+      "no_duplicate_granules": true,
+      "july_august_smap_excluded": "SMAP data Jul 12 - Aug 31 correctly excluded (no matching MODIS composite)"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "validation_date": "2026-12-10",
+  "smap_variables": {
+    "source": "SMAP L4 HDF5 (Geophysical_Data group)",
+    "total_in_hdf5": 6,
+    "total_in_outputs": 3,
+    "extracted_in_code": 6,
+    "written_to_outputs": 3,
+    "variables": [
+      {
+        "name": "sm_surface",
+        "hdf5_path": "Geophysical_Data/sm_surface",
+        "description": "Surface soil moisture (0-5 cm depth)",
+        "units": "m³/m³",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 0.9},
+        "in_hdf5": true,
+        "extracted": true,
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_rootzone",
+        "hdf5_path": "Geophysical_Data/sm_rootzone",
+        "description": "Root-zone soil moisture (0-100 cm depth)",
+        "units": "m³/m³",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 0.9},
+        "in_hdf5": true,
+        "extracted": true,
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_profile",
+        "hdf5_path": "Geophysical_Data/sm_profile",
+        "description": "Total profile soil moisture",
+        "units": "m³/m³",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 0.9},
+        "in_hdf5": true,
+        "extracted": true,
+        "written_to_output": true,
+        "granules": 92,
+        "validation": "EXACT_MATCH"
+      },
+      {
+        "name": "sm_surface_wetness",
+        "hdf5_path": "Geophysical_Data/sm_surface_wetness",
+        "description": "Surface wetness index (dimensionless)",
+        "units": "dimensionless",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 1.0},
+        "in_hdf5": true,
+        "extracted": true,
+        "written_to_output": false,
+        "granules": 0,
+        "validation": "MISSING_FROM_OUTPUT",
+        "note": "Extracted in smap.py TARGET_VARIABLES but not included in output.py write loop"
+      },
+      {
+        "name": "sm_rootzone_wetness",
+        "hdf5_path": "Geophysical_Data/sm_rootzone_wetness",
+        "description": "Root-zone wetness index (dimensionless)",
+        "units": "dimensionless",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 1.0},
+        "in_hdf5": true,
+        "extracted": true,
+        "written_to_output": false,
+        "granules": 0,
+        "validation": "MISSING_FROM_OUTPUT",
+        "note": "Extracted in smap.py TARGET_VARIABLES but not included in output.py write loop"
+      },
+      {
+        "name": "sm_profile_wetness",
+        "hdf5_path": "Geophysical_Data/sm_profile_wetness",
+        "description": "Profile wetness index (dimensionless)",
+        "units": "dimensionless",
+        "data_type": "float32",
+        "fill_value": -9999.0,
+        "valid_range": {"min": 0.0, "max": 1.0},
+        "in_hdf5": true,
+        "extracted": true,
+        "written_to_output": false,
+        "granules": 0,
+        "validation": "MISSING_FROM_OUTPUT",
+        "note": "Extracted in smap.py TARGET_VARIABLES but not included in output.py write loop"
+      }
+    ],
+    "ancillary_variables_in_hdf5": [
+      "sm_surface_pctl", "sm_rootzone_pctl", "sm_profile_pctl",
+      "baseflow_flux", "depth_to_water_table_from_surface",
+      "free_surface_water_on_peat_flux", "heat_flux_ground",
+      "heat_flux_latent", "heat_flux_sensible",
+      "height_lowatmmodlay", "land_evapotranspiration_flux",
+      "land_fraction_saturated", "land_fraction_snow_covered",
+      "land_fraction_unsaturated", "land_fraction_wilting",
+      "leaf_area_index", "mwrtm_vegopacity",
+      "net_downward_longwave_flux", "net_downward_shortwave_flux",
+      "overland_runoff_flux", "precipitation_total_surface_flux",
+      "radiation_longwave_absorbed_flux", "radiation_shortwave_downward_flux",
+      "snow_depth", "snow_mass", "snow_melt_flux", "snowfall_surface_flux",
+      "soil_temp_layer1", "soil_temp_layer2", "soil_temp_layer3",
+      "soil_temp_layer4", "soil_temp_layer5", "soil_temp_layer6",
+      "soil_water_infiltration_flux", "specific_humidity_lowatmmodlay",
+      "surface_pressure", "surface_temp", "temp_lowatmmodlay",
+      "vegetation_greenness_fraction", "windspeed_lowatmmodlay"
+    ],
+    "scientific_interpretation": {
+      "nature": "Model-assimilation product (GEOS-5 + EnKF)",
+      "not_direct_measurement": true,
+      "per_pixel_qa": false,
+      "quality_at": "dataset level (Metadata/DataQuality)",
+      "ist_window": "14:30-17:30 IST (09:00-12:00 UTC)"
+    }
+  },
+  "modis_variables": {
+    "source": "MODIS MOD13Q1 Collection 6.1",
+    "composites": 3,
+    "variables": [
+      {
+        "name": "NDVI",
+        "hdf5_path": "250m_16_days_NDVI",
+        "description": "Normalized Difference Vegetation Index",
+        "units": "NDVI (dimensionless, -1 to 1)",
+        "data_type": "int16 (raw) -> float32 (scaled)",
+        "scale_factor": 0.0001,
+        "fill_value": -3000,
+        "valid_range": {"min": -0.2, "max": 1.0},
+        "written_to_output": true,
+        "aggregation": "Bilinear reprojection to EASE-Grid 2.0"
+      },
+      {
+        "name": "VI_Quality",
+        "hdf5_path": "250m_16_days_VI_Quality",
+        "description": "Quality assurance bitmask (16-bit)",
+        "units": "bitmask",
+        "data_type": "uint16",
+        "fill_value": 65535,
+        "valid_range": {"min": 0, "max": 65534},
+        "written_to_output": false,
+        "note": "Used for QA filtering, not saved as output variable"
+      }
+    ],
+    "qa_bit_definitions_corrected": {
+      "source": "MOD13 Collection 6.1 User Guide",
+      "fields": [
+        {"name": "modland_qa", "bits": [0, 1], "kept": ["produced_good_quality"]},
+        {"name": "vi_usefulness", "bits": [2, 5], "kept": ["best_quality", "good_quality"]},
+        {"name": "aerosol_quantity", "bits": [6, 7], "kept": ["low", "medium"]},
+        {"name": "adjacent_cloud", "bits": [8], "kept": ["no"]},
+        {"name": "atmosphere_brdf", "bits": [9], "kept": ["no_correction", "correction_applied"]},
+        {"name": "mixed_clouds", "bits": [10], "kept": ["no"]},
+        {"name": "land_water_mask", "bits": [11, 13], "kept": ["land_desert", "land_no_desert"]},
+        {"name": "possible_snow_ice", "bits": [14], "kept": ["no"]},
+        {"name": "possible_shadow", "bits": [15], "kept": ["no"]}
+      ],
+      "removed_fields": ["cirrus_detected", "internal_cloud_algo"]
+    },
+    "processing_status": {
+      "reprojection": "WORKING (coordinate bug fixed)",
+      "qa_filtering": "APPLIED (corrected bit definitions)",
+      "aggregation_limitation": "Single bilinear value per target cell; std/median/qa_percentage are placeholders"
+    }
+  }
+}

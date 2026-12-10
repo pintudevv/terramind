@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:42:01.591521",
+  "generated_at": "2026-12-10T09:33:55.369484",
   "phase": "Phase 5",
   "smap": {
     "granules_inspected": 92,
@@ -73,40 +73,38 @@
           "not_useful_other": 384846
         },
         "aerosol_quantity": {
-          "low": 5504085,
-          "high": 12478276
+          "low": 3231778,
+          "medium": 6581986,
+          "high": 2272307,
+          "very_high": 5896290
         },
         "adjacent_cloud": {
-          "no": 9813764,
-          "yes": 8168597
+          "no": 11141426,
+          "yes": 6840935
         },
         "atmosphere_brdf": {
-          "no_correction": 11141426,
-          "correction_applied": 6840935
+          "no_correction": 13418085,
+          "correction_applied": 4564276
         },
         "mixed_clouds": {
-          "no": 13418085,
-          "yes": 4564276
+          "no": 12044223,
+          "yes": 5938138
         },
         "land_water_mask": {
-          "land_desert": 853660,
-          "land_no_desert": 4664186,
-          "inland_water": 11190563,
-          "sea_water": 1273952
+          "land_desert": 4423192,
+          "land_no_desert": 12371247,
+          "inland_water": 952951,
+          "sea_water": 93268,
+          "undefined_4": 0,
+          "undefined_5": 0,
+          "undefined_6": 141703,
+          "undefined_7": 0
         },
         "possible_snow_ice": {
-          "no": 16794439,
-          "yes": 1187922
-        },
-        "possible_shadow": {
-          "no": 17840658,
-          "yes": 141703
-        },
-        "cirrus_detected": {
           "no": 13418085,
           "yes": 4564276
         },
-        "internal_cloud_algo": {
+        "possible_shadow": {
           "no": 12639800,
           "yes": 5342561
         }

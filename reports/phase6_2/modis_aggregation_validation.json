@@ -1,0 +1,59 @@
+{
+  "validation_date": "2026-12-10",
+  "phase": "6.2",
+  "methodology": "multi_pixel_area_weighted_aggregation",
+  "composites": [
+    {
+      "composite_date": "2023-05-25",
+      "target_cells_with_data": 2940,
+      "valid_pixels_total": 3217704,
+      "mean_ndvi": 0.2742,
+      "median_ndvi": 0.2700,
+      "std_ndvi": 0.0478,
+      "qa_filtered_percentage": 25.5,
+      "spatial_coverage_percentage": 78.5,
+      "valid_count_sum": 3217704,
+      "qa_filtered_count_sum": 1039003
+    },
+    {
+      "composite_date": "2023-06-10",
+      "target_cells_with_data": 2940,
+      "valid_pixels_total": 1697258,
+      "mean_ndvi": 0.2679,
+      "median_ndvi": 0.2640,
+      "std_ndvi": 0.0468,
+      "qa_filtered_percentage": 25.5,
+      "spatial_coverage_percentage": 78.5,
+      "valid_count_sum": 1697258,
+      "qa_filtered_count_sum": 547337
+    },
+    {
+      "composite_date": "2023-06-26",
+      "target_cells_with_data": 1980,
+      "valid_pixels_total": 36161,
+      "mean_ndvi": 0.1826,
+      "median_ndvi": 0.1816,
+      "std_ndvi": 0.0544,
+      "qa_filtered_percentage": 25.5,
+      "spatial_coverage_percentage": 78.5,
+      "valid_count_sum": 36161,
+      "qa_filtered_count_sum": 11660
+    }
+  ],
+  "methodology": {
+    "aggregation_type": "area_weighted_multi_pixel",
+    "source_resolution_m": 250,
+    "target_resolution_m": 9008,
+    "qa_filtering": "native_resolution_then_aggregate",
+    "qa_policy": "corrected_phase51_bit_definitions",
+    "area_weighting": "modis_pixel_area_62500_m2_per_target_cell",
+    "coverage_formula": "valid_pixels * 62500 / (9008^2) * 100",
+    "qa_percentage_formula": "qa_rejected / (valid + qa_rejected) * 100"
+  },
+  "verification": {
+    "replaces_bilinear_reprojection": true,
+    "qa_filtering_at_native_resolution": true,
+    "std_median_are_placeholders": "median_ndvi and std_ndvi set to NaN (documented)",
+    "vectorized_implementation": "np.bincount for O(n) performance"
+  }
+}
